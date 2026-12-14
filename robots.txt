@@ -3,7 +3,7 @@ Disallow:
 Sitemap: https://sebiglesias.com.ar/sitemap.xml
 
 User-agent: Bingbot
-Crawl-delay: 1
+Allow: /
 
 User-agent: DuckDuckBot
 Allow: /
