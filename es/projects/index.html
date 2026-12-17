@@ -1,0 +1,3272 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Proyectos de ingeniería de software, apps web y microapps/calculadoras gratuitas de Sebastián Iglesias.">
+  <meta name="theme-color" content="#005f73">
+  <meta name="color-scheme" content="light dark">
+  <title>Proyectos y Microapps — Sebastián Iglesias</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+  <link rel="canonical" href="https://sebiglesias.com.ar/es/projects/" />
+  <link rel="alternate" hreflang="en" href="https://sebiglesias.com.ar/projects/" />
+  <link rel="alternate" hreflang="es" href="https://sebiglesias.com.ar/es/projects/" />
+  <link rel="alternate" hreflang="x-default" href="https://sebiglesias.com.ar/projects/" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf) format('truetype')}@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf) format('truetype')}</style>
+  <link rel="stylesheet" href="/css/bootstrap-replacement.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/hobby.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/projects.css">
+  <script>!function(){var t=localStorage.getItem('theme-preference')||'system';document.documentElement.dataset.theme=t==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;}();</script>
+  <script src="/js/theme.js"></script>
+  <script data-goatcounter="https://xebox.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BNDBQP0W7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2BNDBQP0W7');
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Proyectos y Microapps — Sebastián Iglesias">
+  <meta property="og:description" content="Proyectos de ingeniería de software, apps web y microapps/calculadoras gratuitas de Sebastián Iglesias.">
+  <meta property="og:url" content="https://sebiglesias.com.ar/es/projects/">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Sebastian Iglesias">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+	<div class="container px-5">
+
+		<button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir menú de navegación">
+			Menú
+			<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi" viewBox="0 0 16 16" aria-hidden="true">
+				<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+			</svg>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarResponsive">
+			<a class="navbar-brand fw-bold" href="/es/#aboutme">Sebastian Iglesias</a>
+			<ul class="navbar-nav ms-auto me-4 my-lg-0">
+				<li>
+					<a class="nav-link me-lg-3" href="/es/#aboutme">Sobre mí</a>
+				</li>
+				<li>
+					<a class="nav-link me-lg-3" href="/es/#work-experience">Experiencia</a>
+				</li>
+				<li>
+					<a class="nav-link me-lg-3" href="/es/#education">Educación</a>
+				</li>
+				<li>
+					<a class="nav-link me-lg-3" href="/es/#contact">Trabajá Conmigo</a>
+				</li>
+				<li>
+					<a class="nav-link me-lg-3" href="https://www.linkedin.com/in/sebiglesias" aria-label="Sebastián Iglesias en LinkedIn">
+						Linkedin
+						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+							<path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a class="nav-link me-lg-3" href="https://github.com/sebiglesias" aria-label="Sebastián Iglesias en GitHub">
+						Github
+						<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16" aria-hidden="true">
+							<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+						</svg>
+					</a>
+				</li>
+				<li class="nav-item"><a class="nav-link me-lg-3" href="/assets/es/cv.pdf" title="Descargar currículum en español (PDF)">
+					&#127462;&#127479;
+					CV
+				</a>
+				</li>
+				<li class="nav-item lang-switch">
+					<a class="nav-link me-lg-3" href="/projects/" lang="en" aria-label="Switch to English">EN</a>
+				</li>
+			</ul>
+		</div>
+		<button id="theme-toggle" class="theme-toggle ms-2" onclick="window.__themeToggle()" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
+		</button>
+	</div>
+</nav>
+  <main id="main-content">
+    <header class="dir-hero">
+      <div class="container">
+        <a class="dir-breadcrumb" href="/es/">← Volver al inicio</a>
+        <h1>Proyectos</h1>
+        <p class="dir-lead">Proyectos de ingeniería de software, apps web y calculadoras gratuitas de Sebastián Iglesias.</p>
+      </div>
+    </header>
+
+    <div class="dir-controls-wrap">
+      <div class="container">
+        <div class="dir-controls">
+          <div class="dir-top-row">
+            <div class="tier-switcher" role="group" aria-label="Filter by tag">
+              <button type="button" class="tier-btn" data-tier-filter="all" aria-pressed="true">Todos (85)</button>
+              <button type="button" class="tier-btn" data-tier-filter="notable" aria-pressed="false">Proyectos (15)</button>
+              <button type="button" class="tier-btn" data-tier-filter="microapp" aria-pressed="false">Microapps (70)</button>
+            </div>
+            <div class="dir-search-wrap">
+              <input id="dir-search" class="dir-search-input" type="search" placeholder="Buscar..." aria-label="Buscar..." autocomplete="off">
+              <span id="dir-count" class="dir-count-label">85 · +156</span>
+            </div>
+          </div>
+          <div class="dir-filter-pills" role="group" aria-label="Filter by category">
+            <button type="button" class="dir-filter-btn" data-cat="all" aria-pressed="true">Todas</button><button type="button" class="dir-filter-btn" data-cat="finance" aria-pressed="false">💰 Finanzas y Economía Argentina</button><button type="button" class="dir-filter-btn" data-cat="food" aria-pressed="false">🍕 Gastronomía, Reuniones y Eventos</button><button type="button" class="dir-filter-btn" data-cat="diy" aria-pressed="false">🛠️ Construcción, Hogar, Solar y DIY</button><button type="button" class="dir-filter-btn" data-cat="travel" aria-pressed="false">✈️ Viajes, Vehículos y Movilidad</button><button type="button" class="dir-filter-btn" data-cat="health" aria-pressed="false">🏃 Salud, Fitness y Mascotas</button><button type="button" class="dir-filter-btn" data-cat="tools" aria-pressed="false">🎮 Deportes, Juegos, Impresión 3D y Utilidades</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="projects-main-wrap" aria-label="Proyectos">
+        <div class="dir-cards-grid">
+          <div class="project-card" data-tier="notable" data-cat="food" data-search="sushi piece counter una herramienta minimalista para contar piezas de sushi y registrar tu consumo. simple, limpia y efectiva — perfecta para los amantes del sushi que quieren llevar la cuenta. sushi-piece-counter gastronomía, reuniones y eventos proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Sushi Piece Counter</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2024</div>
+							<div class="status-badge status-active">Activo</div>
+						</div>
+					</div>
+
+					<picture>
+					<source srcset="/img/sushi.webp" type="image/webp">
+					<img src="/img/sushi.png" alt="Captura de pantalla de la aplicación Sushi Piece Counter mostrando el plato de sushi y el contador de piezas." class="project-image" loading="lazy" width="512" height="512">
+				</picture>
+
+					<p class="project-description">
+						Una herramienta minimalista para contar piezas de sushi y registrar tu consumo. Simple, limpia y efectiva — perfecta para los amantes del sushi que quieren llevar la cuenta.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Vanilla JavaScript</span>
+						<span class="tech-tag">CSS</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/sushi-piece-counter/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="food" data-search="empanadin un organizador simple de empanadas para coordinar pedidos con amigos. empanadin gastronomía, reuniones y eventos proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Empanadin</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2025</div>
+							<div class="status-badge status-active">Activo</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🥟</div>
+
+					<p class="project-description">
+						Un organizador simple de empanadas para coordinar pedidos con amigos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Typescript</span>
+						<span class="tech-tag">Next.js</span>
+						<span class="tech-tag">Tailwind</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/empanadin/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="exam clock reloj de examen online gratuito con cuenta regresiva en vivo, barra de progreso animada y seguimiento automático de tiempo extra. configurá horas de inicio y fin para monitorear el progreso del examen en tiempo real. exam-clock deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Exam Clock</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2025</div>
+							<div class="status-badge status-active">Activo</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⏱️</div>
+
+					<p class="project-description">
+						Reloj de examen online gratuito con cuenta regresiva en vivo, barra de progreso animada y seguimiento automático de tiempo extra. Configurá horas de inicio y fin para monitorear el progreso del examen en tiempo real.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Vanilla JavaScript</span>
+						<span class="tech-tag">CSS</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/exam-clock/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="color change g-code subí tu g-code sliceado, previsualizalo en 3d, elegí dónde cambiar el color del filamento y descargá el g-code con los cambios m600 insertados. hecho para mi hobby de impresión 3d. color-change deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Color Change G-code</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🎨</div>
+
+					<p class="project-description">
+						Subí tu G-code sliceado, previsualizalo en 3D, elegí dónde cambiar el color del filamento y descargá el G-code con los cambios M600 insertados. Hecho para mi hobby de impresión 3D.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">three.js</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/color-change/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="callsign lookup pegá un indicativo (callsign) de radioaficionado y obtené al instante el país, las zonas dxcc y el rumbo de antena desde tu qth. hecho para mi hobby de radioafición. callsign deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Callsign Lookup</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">📡</div>
+
+					<p class="project-description">
+						Pegá un indicativo (callsign) de radioaficionado y obtené al instante el país, las zonas DXCC y el rumbo de antena desde tu QTH. Hecho para mi hobby de radioafición.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Vanilla JavaScript</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">CSS</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/callsign/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="finance" data-search="juntadita dividí gastos fácilmente con juntadita, la aplicación perfecta para gestionar costos compartidos. simplificá las finanzas grupales con una interfaz intuitiva diseñada para un seguimiento de gastos sin esfuerzo. juntadita finanzas y economía argentina proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Juntadita</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2024</div>
+							<div class="status-badge status-active">Activo</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💰</div>
+
+					<p class="project-description">
+						Dividí gastos fácilmente con Juntadita, la aplicación perfecta para gestionar costos compartidos. Simplificá las finanzas grupales con una interfaz intuitiva diseñada para un seguimiento de gastos sin esfuerzo.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">React</span>
+						<span class="tech-tag">shadcn/ui</span>
+						<span class="tech-tag">TypeScript</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/juntadita/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Sitio web
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="telekino resultados números ganadores del telekino y rekino actualizados en tiempo real con historial completo de sorteos, buscador y scraping diario automatizado. telekino deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Telekino Resultados</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🎰</div>
+
+					<p class="project-description">
+						Números ganadores del Telekino y Rekino actualizados en tiempo real con historial completo de sorteos, buscador y scraping diario automatizado.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">BeautifulSoup</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">GitHub Pages</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/telekino/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="matchbuddy organizá partidos, gestioná jugadores y generá equipos balanceados con facilidad. una plataforma integral de gestión deportiva diseñada para optimizar la organización de equipos y la coordinación de jugadores.  deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">MatchBuddy</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2025</div>
+							<div class="status-badge status-disabled">Inactivo</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚽</div>
+
+					<p class="project-description">
+						Organizá partidos, gestioná jugadores y generá equipos balanceados con facilidad. Una plataforma integral de gestión deportiva diseñada para optimizar la organización de equipos y la coordinación de jugadores.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Next.js</span>
+						<span class="tech-tag">React</span>
+						<span class="tech-tag">Spring</span>
+						<span class="tech-tag">Java</span>
+						<span class="tech-tag">TypeScript</span>
+						<span class="tech-tag">PostgreSQL</span>
+						<span class="tech-tag">Nginx</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://www.youtube.com/watch?v=lqyBAS87iN8" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+							</svg>
+							Video Demo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="fútbol hoy argentina partidos del fútbol argentino en vivo, horarios oficiales y canales de televisión (pack fútbol, espn, tnt sports, tyc sports, disney+). actualizado automáticamente 3 veces al día. futbol deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Fútbol Hoy Argentina</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚽</div>
+
+					<p class="project-description">
+						Partidos del fútbol argentino en vivo, horarios oficiales y canales de televisión (Pack Fútbol, ESPN, TNT Sports, TyC Sports, Disney+). Actualizado automáticamente 3 veces al día.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">GitHub Actions</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">Schema.org</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/futbol/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+
+					<div class="project-tech" style="margin-top: 0.75rem; margin-bottom: 0;">
+						<a href="https://sebiglesias.com.ar/futbol/boca.html" class="tech-tag" style="text-decoration:none;">Boca</a>
+						<a href="https://sebiglesias.com.ar/futbol/river.html" class="tech-tag" style="text-decoration:none;">River</a>
+						<a href="https://sebiglesias.com.ar/futbol/racing.html" class="tech-tag" style="text-decoration:none;">Racing</a>
+						<a href="https://sebiglesias.com.ar/futbol/independiente.html" class="tech-tag" style="text-decoration:none;">Independiente</a>
+						<a href="https://sebiglesias.com.ar/futbol/san-lorenzo.html" class="tech-tag" style="text-decoration:none;">San Lorenzo</a>
+						<a href="https://sebiglesias.com.ar/futbol/seleccion.html" class="tech-tag" style="text-decoration:none;">Selección</a>
+						<a href="https://sebiglesias.com.ar/futbol/messi.html" class="tech-tag" style="text-decoration:none;">Messi</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="tools" data-search="feriados argentina cuenta regresiva oficial al próximo feriado en argentina con alertas de fin de semana largo (3 y 4 días), feriados puente y calendario nacional. actualización diaria automática. feriados deportes, juegos, impresión 3d y utilidades proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Feriados Argentina</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🗓️</div>
+
+					<p class="project-description">
+						Cuenta regresiva oficial al próximo feriado en Argentina con alertas de fin de semana largo (3 y 4 días), feriados puente y calendario nacional. Actualización diaria automática.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">GitHub Actions</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">Schema.org</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/feriados/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="finance" data-search="billeteras &amp; dólar hoy compará rendimientos y tasas tna de billeteras virtuales (mercado pago, naranja x, personal pay, ualá) y pizarra del dólar en vivo (blue, mep, tarjeta) con calculadora interactiva. billeteras finanzas y economía argentina proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Billeteras & Dólar Hoy</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💵</div>
+
+					<p class="project-description">
+						Compará rendimientos y tasas TNA de billeteras virtuales (Mercado Pago, Naranja X, Personal Pay, Ualá) y pizarra del dólar en vivo (Blue, MEP, Tarjeta) con calculadora interactiva.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">DolarApi</span>
+						<span class="tech-tag">Fintech</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/billeteras/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="finance" data-search="calculadora de inflación calculá la inflación acumulada, el valor ajustado de pesos y la pérdida de poder adquisitivo con datos oficiales del ipc indec actualizados automáticamente. inflacion finanzas y economía argentina proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Inflación</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">📈</div>
+
+					<p class="project-description">
+						Calculá la inflación acumulada, el valor ajustado de pesos y la pérdida de poder adquisitivo con datos oficiales del IPC INDEC actualizados automáticamente.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">INDEC API</span>
+						<span class="tech-tag">Finanzas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/inflacion/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="travel" data-search="franco colapinto f1 horarios en hora argentina (art gmt-3) para seguir a franco colapinto en la fórmula 1: countdown a la próxima carrera, cronograma de prácticas, qualy y canales de tv. colapinto viajes, vehículos y movilidad proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Franco Colapinto F1</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏎️</div>
+
+					<p class="project-description">
+						Horarios en hora argentina (ART GMT-3) para seguir a Franco Colapinto en la Fórmula 1: countdown a la próxima carrera, cronograma de prácticas, qualy y canales de TV.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">F1</span>
+						<span class="tech-tag">Deportes</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/colapinto/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="diy" data-search="spool scale — impresión 3d calculá exactamente cuánto filamento te queda en una bobina de impresión 3d pesándola y restando la tara del carretel con presets oficiales (bambu, prusa, etc.). spool-scale construcción, hogar, solar y diy proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Spool Scale — Impresión 3D</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚖️</div>
+
+					<p class="project-description">
+						Calculá exactamente cuánto filamento te queda en una bobina de impresión 3D pesándola y restando la tara del carretel con presets oficiales (Bambu, Prusa, etc.).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">3D Printing</span>
+						<span class="tech-tag">Makers</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/spool-scale/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="notable" data-cat="finance" data-search="argentina economic &amp; tax data api (json) api rest json en vivo y explorador openapi 3.0 con cotizaciones de dólar (blue, mep, ccl, oficial), escalas monotributo arca 2026, tasas tna de plazo fijo bcra e ipc indec. ar-data-api finanzas y economía argentina proyecto">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Argentina Economic & Tax Data API (JSON)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🔌</div>
+
+					<p class="project-description">
+						API REST JSON en vivo y explorador OpenAPI 3.0 con cotizaciones de Dólar (Blue, MEP, CCL, Oficial), escalas Monotributo ARCA 2026, tasas TNA de Plazo Fijo BCRA e IPC INDEC.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-project">Proyecto</span>
+						<span class="tech-tag">REST API</span>
+						<span class="tech-tag">OpenAPI 3.0</span>
+						<span class="tech-tag">Cloudflare</span>
+						<span class="tech-tag">Fintech</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/ar-data-api/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de nafta &amp; viajes presupuestá el costo de combustible y peajes para viajar en auto en argentina. precios oficiales de surtidor secretaría de energía / ypf y división de gastos por persona. nafta finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Nafta &amp; Viajes</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⛽</div>
+
+					<p class="project-description">
+						Presupuestá el costo de combustible y peajes para viajar en auto en Argentina. Precios oficiales de surtidor Secretaría de Energía / YPF y división de gastos por persona.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Viajes</span>
+						<span class="tech-tag">Autos</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/nafta/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de vacaciones y plus vacacional calculá cuántos días te corresponden por antigüedad según la lct 20.744 y el plus vacacional con divisor 25. liquidación exacta, adelanto y sueldo neto en mano. vacaciones finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Vacaciones y Plus Vacacional</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏖️</div>
+
+					<p class="project-description">
+						Calculá cuántos días te corresponden por antigüedad según la LCT 20.744 y el plus vacacional con divisor 25. Liquidación exacta, adelanto y sueldo neto en mano.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">LCT</span>
+						<span class="tech-tag">Vacaciones</span>
+						<span class="tech-tag">Laboral</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/vacaciones/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora empleada doméstica calculá el sueldo por hora y mensual del personal de casas particulares en argentina. escala oficial cntcp/arca, antigüedad, zona desfavorable y recibo listo para compartir. empleada-domestica finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora Empleada Doméstica</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧹</div>
+
+					<p class="project-description">
+						Calculá el sueldo por hora y mensual del personal de casas particulares en Argentina. Escala oficial CNTCP/ARCA, antigüedad, zona desfavorable y recibo listo para compartir.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">CNTCP</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/empleada-domestica/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="pizzadita — calculadora de pizzas calculá cuántas pizzas pedir o cocinar según cuántas personas son. desglose de porciones, recomendación de gustos y sugerencias para eventos grupales. pizzadita gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Pizzadita — Calculadora de Pizzas</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍕</div>
+
+					<p class="project-description">
+						Calculá cuántas pizzas pedir o cocinar según cuántas personas son. Desglose de porciones, recomendación de gustos y sugerencias para eventos grupales.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Gastronomía</span>
+						<span class="tech-tag">Eventos</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/pizzadita/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="escalas monotributo simulador interactivo de categorías del monotributo arca (ex-afip) y tabla completa de escalas a a k con cuotas mensuales para servicios y comercio. monotributo finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Escalas Monotributo</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧾</div>
+
+					<p class="project-description">
+						Simulador interactivo de categorías del Monotributo ARCA (ex-AFIP) y tabla completa de escalas A a K con cuotas mensuales para Servicios y Comercio.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">ARCA</span>
+						<span class="tech-tag">Tributario</span>
+						<span class="tech-tag">Simulador</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/monotributo/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora de materiales de construcción calculá materiales exactos para corralón: pintura látex por m², ladrillos huecos y mezcla de asiento, cerámicos con pegamento y recortes, y hormigón para contrapisos. materiales construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Materiales de Construcción</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧱</div>
+
+					<p class="project-description">
+						Calculá materiales exactos para corralón: pintura látex por m², ladrillos huecos y mezcla de asiento, cerámicos con pegamento y recortes, y hormigón para contrapisos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Corralón</span>
+						<span class="tech-tag">Pintura</span>
+						<span class="tech-tag">DIY</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/materiales/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="tools" data-search="tirar moneda online tirá una moneda virtual online con animación 3d realista y física de giro. ¿cara o ceca? ideal para sorteos rápidos, decisiones al azar y definir turnos. coin-flip deportes, juegos, impresión 3d y utilidades microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Tirar Moneda Online</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🪙</div>
+
+					<p class="project-description">
+						Tirá una moneda virtual online con animación 3D realista y física de giro. ¿Cara o ceca? Ideal para sorteos rápidos, decisiones al azar y definir turnos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">CSS 3D</span>
+						<span class="tech-tag">Utilidad</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/coin-flip/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="tools" data-search="solitario un solitario clásico llevado a la web. disfrutá del juego atemporal con una interfaz limpia e intuitiva.  deportes, juegos, impresión 3d y utilidades microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Solitario</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Activo</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🃏</div>
+
+					<p class="project-description">
+						Un solitario clásico llevado a la web. Disfrutá del juego atemporal con una interfaz limpia e intuitiva.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">HTML</span>
+						<span class="tech-tag">CSS</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://solitario.ar" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Jugá ahora
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora sueldo neto calculá tu sueldo de bolsillo en argentina a partir del bruto: descuentos de jubilación (11%), obra social (3%), pami (3%), cálculo de aguinaldo (sac) y horas extras. sueldo-neto finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora Sueldo Neto</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💼</div>
+
+					<p class="project-description">
+						Calculá tu sueldo de bolsillo en Argentina a partir del bruto: descuentos de jubilación (11%), obra social (3%), PAMI (3%), cálculo de aguinaldo (SAC) y horas extras.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">LCT</span>
+						<span class="tech-tag">Laboral</span>
+						<span class="tech-tag">Calculadora</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/sueldo-neto/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de alquileres calculá el aumento exacto de tu alquiler en argentina según el índice icl del banco central o ipc indec. ajustes trimestrales, semestrales y anuales con resumen para whatsapp. alquileres finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Alquileres</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏠</div>
+
+					<p class="project-description">
+						Calculá el aumento exacto de tu alquiler en Argentina según el Índice ICL del Banco Central o IPC INDEC. Ajustes trimestrales, semestrales y anuales con resumen para WhatsApp.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">BCRA ICL</span>
+						<span class="tech-tag">Inmobiliario</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/alquileres/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de aguinaldo (sac) calculá tu sueldo anual complementario bruto y en mano. deducciones de ley (11% jubilación, 3% pami, 3% obra social), proporcional y fechas límite de cobro. aguinaldo finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Aguinaldo (SAC)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💰</div>
+
+					<p class="project-description">
+						Calculá tu sueldo anual complementario bruto y en mano. Deducciones de ley (11% jubilación, 3% PAMI, 3% obra social), proporcional y fechas límite de cobro.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">Ley 23.041</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/aguinaldo/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de indemnización laboral calculá tu liquidación final por despido incausado o renuncia bajo la ley de contrato de trabajo (art. 245 lct, falta de preaviso, vacaciones no gozadas y sac proporcional). indemnizacion finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Indemnización Laboral</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚖️</div>
+
+					<p class="project-description">
+						Calculá tu liquidación final por despido incausado o renuncia bajo la Ley de Contrato de Trabajo (Art. 245 LCT, falta de preaviso, vacaciones no gozadas y SAC proporcional).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Legales</span>
+						<span class="tech-tag">LCT 20.744</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/indemnizacion/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="simulador de créditos uva simulá tu crédito hipotecario uva con valor diario oficial del bcra. calculá la cuota inicial en pesos y uvas, sueldo familiar mínimo requerido (25% rci) y tasas bancarias. hipotecario-uva finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Simulador de Créditos UVA</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏠</div>
+
+					<p class="project-description">
+						Simulá tu crédito hipotecario UVA con valor diario oficial del BCRA. Calculá la cuota inicial en pesos y UVAs, sueldo familiar mínimo requerido (25% RCI) y tasas bancarias.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">BCRA UVA</span>
+						<span class="tech-tag">Inmobiliario</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/hipotecario-uva/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de jubilación &amp; aportes estimá cuándo te jubilás en argentina y cuántos años de aportes tenés. edad jubilatoria (60 mujeres, 65 varones), compensación 2x1 por exceso de edad y alternativa puam anses. jubilacion finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Jubilación &amp; Aportes</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">👵</div>
+
+					<p class="project-description">
+						Estimá cuándo te jubilás en Argentina y cuántos años de aportes tenés. Edad jubilatoria (60 mujeres, 65 varones), compensación 2x1 por exceso de edad y alternativa PUAM ANSES.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Previsional</span>
+						<span class="tech-tag">ANSES</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/jubilacion/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de cuotas vs. contado descubrí si te conviene pagar en cuotas o al contado en argentina. compara el recargo de financiación contra el rendimiento de billeteras virtuales o plazo fijo usando valor presente neto (vpn). cuotas finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Cuotas vs. Contado</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💳</div>
+
+					<p class="project-description">
+						Descubrí si te conviene pagar en cuotas o al contado en Argentina. Compara el recargo de financiación contra el rendimiento de billeteras virtuales o plazo fijo usando Valor Presente Neto (VPN).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">VPN</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/cuotas/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de transferencia auto y moto estimá el costo total de transferir un vehículo en argentina. arancel 1% dnrpa nacional, bonificación 08 digital (-20%), impuesto de sellos por provincia (caba, pba, cba, sfe) y aranceles fijos. transferencia-auto finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Transferencia Auto y Moto</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚗</div>
+
+					<p class="project-description">
+						Estimá el costo total de transferir un vehículo en Argentina. Arancel 1% DNRPA nacional, bonificación 08 digital (-20%), impuesto de sellos por provincia (CABA, PBA, Cba, SFe) y aranceles fijos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">DNRPA</span>
+						<span class="tech-tag">Autos</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/transferencia-auto/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="comparador de plazo fijo (bcra) compará en vivo las tasas de interés (tna y tea) de más de 30 bancos según el régimen informativo oficial del bcra. simulador de ganancia en pesos a 30 días y filtro para no clientes. plazo-fijo finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Comparador de Plazo Fijo (BCRA)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏦</div>
+
+					<p class="project-description">
+						Compará en vivo las tasas de interés (TNA y TEA) de más de 30 bancos según el régimen informativo oficial del BCRA. Simulador de ganancia en pesos a 30 días y filtro para no clientes.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">BCRA</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/plazo-fijo/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de consumo eléctrico calculá tu factura de luz mensual de edenor y edesur con los cuadros tarifarios oficiales del enre. categorías r1 a r9, segmentación rase (n1, n2, n3) y tope de 350 kwh subsidiados. consumo-electrico finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Consumo Eléctrico</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚡</div>
+
+					<p class="project-description">
+						Calculá tu factura de luz mensual de Edenor y Edesur con los cuadros tarifarios oficiales del ENRE. Categorías R1 a R9, segmentación RASE (N1, N2, N3) y tope de 350 kWh subsidiados.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">ENRE</span>
+						<span class="tech-tag">Edenor/Edesur</span>
+						<span class="tech-tag">Servicios</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/consumo-electrico/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de cuota alimentaria calculá la cuota alimentaria por hijo basada en la canasta de crianza oficial del indec y la división proporcional de ingresos de ambos progenitores (arts. 658 y 660 cccn). cuota-alimentaria finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Cuota Alimentaria</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⚖️</div>
+
+					<p class="project-description">
+						Calculá la cuota alimentaria por hijo basada en la Canasta de Crianza oficial del INDEC y la división proporcional de ingresos de ambos progenitores (Arts. 658 y 660 CCCN).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">INDEC</span>
+						<span class="tech-tag">CCCN</span>
+						<span class="tech-tag">Familia</span>
+						<span class="tech-tag">Legal</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/cuota-alimentaria/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de horas extras calculá el valor de tus horas extras al 50% y 100%, recargo nocturno (13.33%), deducciones de ley y tope mensual de 30 horas según la lct 20.744. horas-extras finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Horas Extras</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">⏱️</div>
+
+					<p class="project-description">
+						Calculá el valor de tus horas extras al 50% y 100%, recargo nocturno (13.33%), deducciones de ley y tope mensual de 30 horas según la LCT 20.744.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">LCT</span>
+						<span class="tech-tag">Sueldos</span>
+						<span class="tech-tag">Laboral</span>
+						<span class="tech-tag">Argentina</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/horas-extras/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de impuesto a las ganancias estimá la retención mensual del impuesto a las ganancias (4ta categoría) para empleados en relación de dependencia. escalas art. 94 y deducciones arca (ex-afip). ganancias finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Impuesto a las Ganancias</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💼</div>
+
+					<p class="project-description">
+						Estimá la retención mensual del Impuesto a las Ganancias (4ta Categoría) para empleados en relación de dependencia. Escalas Art. 94 y deducciones ARCA (ex-AFIP).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">ARCA</span>
+						<span class="tech-tag">AFIP</span>
+						<span class="tech-tag">Impuestos</span>
+						<span class="tech-tag">Finanzas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/ganancias/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de intereses judiciales liquidá montos en mora y reclamos judiciales con tasa activa bna (civil/comercial), tasa pasiva bapro (scba) y criterio laboral cnat acta 2783 (ipc indec + 3% post-oliva). intereses-judiciales finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Intereses Judiciales</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏛️</div>
+
+					<p class="project-description">
+						Liquidá montos en mora y reclamos judiciales con Tasa Activa BNA (Civil/Comercial), Tasa Pasiva BAPRO (SCBA) y Criterio Laboral CNAT Acta 2783 (IPC INDEC + 3% post-Oliva).
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Judicial</span>
+						<span class="tech-tag">BNA</span>
+						<span class="tech-tag">BAPRO</span>
+						<span class="tech-tag">CNAT</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/intereses-judiciales/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="simulador de factura de gas calculá el costo mensual de tu factura de gas natural simulando el uso de estufas, calefón y cocina. cuadros tarifarios enargas y segmentación rase n1, n2 y n3. consumo-gas finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Simulador de Factura de Gas</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🔥</div>
+
+					<p class="project-description">
+						Calculá el costo mensual de tu factura de gas natural simulando el uso de estufas, calefón y cocina. Cuadros tarifarios ENARGAS y segmentación RASE N1, N2 y N3.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">ENARGAS</span>
+						<span class="tech-tag">MetroGAS</span>
+						<span class="tech-tag">Naturgy</span>
+						<span class="tech-tag">Servicios</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/consumo-gas/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="tools" data-search="conversor y tabla de talles tabla interactiva de equivalencia de talles para argentina: zapatillas (ar vs us, uk, eur, cm) y tablas de medidas para comprar remeras y jeans por internet. talles deportes, juegos, impresión 3d y utilidades microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Conversor y Tabla de Talles</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">👟</div>
+
+					<p class="project-description">
+						Tabla interactiva de equivalencia de talles para Argentina: zapatillas (AR vs US, UK, EUR, CM) y tablas de medidas para comprar remeras y jeans por internet.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Calzado</span>
+						<span class="tech-tag">Ropa</span>
+						<span class="tech-tag">Shopping</span>
+						<span class="tech-tag">Moda</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/talles/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="travel" data-search="vtv y patentes argentina calculá el mes de vencimiento de la verificación técnica vehicular por terminación de patente para autos y motos en caba y pba, costos oficiales y checklist para aprobar. vtv viajes, vehículos y movilidad microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">VTV y Patentes Argentina</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚗</div>
+
+					<p class="project-description">
+						Calculá el mes de vencimiento de la Verificación Técnica Vehicular por terminación de patente para autos y motos en CABA y PBA, costos oficiales y checklist para aprobar.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">VTV</span>
+						<span class="tech-tag">Patentes</span>
+						<span class="tech-tag">Tránsito</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/vtv/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora de frigorías (aire acondicionado) dimensioná la potencia justa en frigorías y btu para tu habitación con simulador 3d interactivo en tiempo real según dimensiones, sol y aislación. frigorias construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Frigorías (Aire Acondicionado)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">❄️</div>
+
+					<p class="project-description">
+						Dimensioná la potencia justa en frigorías y BTU para tu habitación con simulador 3D interactivo en tiempo real según dimensiones, sol y aislación.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Climatización</span>
+						<span class="tech-tag">3D Canvas</span>
+						<span class="tech-tag">Eficiencia</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/frigorias/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="generador y validador de cuil / cuit obtené tu cuil oficial a partir del dni y género o validá cuits de personas y empresas con algoritmo módulo 11 oficial y credencial 3d imprimible. cuil finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Generador y Validador de CUIL / CUIT</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🪪</div>
+
+					<p class="project-description">
+						Obtené tu CUIL oficial a partir del DNI y género o validá CUITs de personas y empresas con algoritmo Módulo 11 oficial y credencial 3D imprimible.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">ARCA</span>
+						<span class="tech-tag">ANSES</span>
+						<span class="tech-tag">Módulo 11</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/cuil/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="travel" data-search="calculadora de multas de tránsito en uf calculá el costo en pesos de tus infracciones en caba y pba según la unidad fija (uf) actualizada, descuento del 50% por pago voluntario y scoring. multas viajes, vehículos y movilidad microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Multas de Tránsito en UF</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚦</div>
+
+					<p class="project-description">
+						Calculá el costo en pesos de tus infracciones en CABA y PBA según la Unidad Fija (UF) actualizada, descuento del 50% por pago voluntario y scoring.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Tránsito</span>
+						<span class="tech-tag">UFs</span>
+						<span class="tech-tag">Scoring</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/multas/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora de litros y cloro de pileta calculá el volumen en litros y la dosificación exacta de cloro, alguicida y clarificador para piletas de material, fibra y pelopincho con simulador 3d de agua. pileta construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Litros y Cloro de Pileta</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏊</div>
+
+					<p class="project-description">
+						Calculá el volumen en litros y la dosificación exacta de cloro, alguicida y clarificador para piletas de material, fibra y Pelopincho con simulador 3D de agua.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Mantenimiento</span>
+						<span class="tech-tag">Químicos</span>
+						<span class="tech-tag">3D Canvas</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/pileta/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="calculadora de costos de impresión 3d cotizá piezas 3d en filamento (pla, petg, resina), consumo eléctrico y amortización de máquina con cama 3d interactiva y exportá cotizaciones a whatsapp y pdf. impresion-3d salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Costos de Impresión 3D</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🖨️</div>
+
+					<p class="project-description">
+						Cotizá piezas 3D en filamento (PLA, PETG, Resina), consumo eléctrico y amortización de máquina con cama 3D interactiva y exportá cotizaciones a WhatsApp y PDF.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Impresión 3D</span>
+						<span class="tech-tag">Cotizador</span>
+						<span class="tech-tag">WhatsApp</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/impresion-3d/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="calculadora de semanas de embarazo y fum calculá semanas y días de gestación con la regla de naegele, fecha probable de parto (fpp) y tamaño comparativo del bebé semana a semana. embarazo salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Semanas de Embarazo y FUM</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">👶</div>
+
+					<p class="project-description">
+						Calculá semanas y días de gestación con la Regla de Naegele, fecha probable de parto (FPP) y tamaño comparativo del bebé semana a semana.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Maternidad</span>
+						<span class="tech-tag">Naegele</span>
+						<span class="tech-tag">Gestación</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/embarazo/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="calculadora de edad de mascota y racionador calculá los años humanos biológicos reales de tu perro o gato según tamaño de raza y obtené la porción diaria exacta en gramos con comedero interactivo. edad-perro salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Edad de Mascota y Racionador</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🐾</div>
+
+					<p class="project-description">
+						Calculá los años humanos biológicos reales de tu perro o gato según tamaño de raza y obtené la porción diaria exacta en gramos con comedero interactivo.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Veterinaria</span>
+						<span class="tech-tag">Nutrición</span>
+						<span class="tech-tag">Canino</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/edad-perro/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="calculadora de ratio de café y cronómetro barista calculadora de proporciones de café y agua con cronómetro interactivo de vertido paso a paso para v60, prensa francesa, aeropress, chemex y espresso. cafe-ratio gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Ratio de Café y Cronómetro Barista</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">☕</div>
+
+					<p class="project-description">
+						Calculadora de proporciones de café y agua con cronómetro interactivo de vertido paso a paso para V60, Prensa Francesa, AeroPress, Chemex y Espresso.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Café</span>
+						<span class="tech-tag">Gastronomía</span>
+						<span class="tech-tag">Barista</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/cafe-ratio/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora solar camper y consumo 12v dimensioná el sistema eléctrico 12v de tu furgoneta camper o motorhome: cálculo de consumo diario en wh/ah, banco de baterías de litio lifepo4 vs agm, paneles solares y regulador mppt. camper-solar construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora Solar Camper y Consumo 12V</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚐</div>
+
+					<p class="project-description">
+						Dimensioná el sistema eléctrico 12V de tu furgoneta camper o motorhome: cálculo de consumo diario en Wh/Ah, banco de baterías de Litio LiFePO4 vs AGM, paneles solares y regulador MPPT.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Camper</span>
+						<span class="tech-tag">Solar 12V</span>
+						<span class="tech-tag">Off-Grid</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/camper-solar/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora de durlock y construcción en seco calculadora interactiva de materiales para tabiques divisorios, revestimientos y cielorrasos suspendidos. calcula placas, soleras, montantes, tornillos t1/t2, masilla y cinta para el corralón. durlock construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Durlock y Construcción en Seco</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏗️</div>
+
+					<p class="project-description">
+						Calculadora interactiva de materiales para tabiques divisorios, revestimientos y cielorrasos suspendidos. Calcula placas, soleras, montantes, tornillos T1/T2, masilla y cinta para el corralón.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Hogar</span>
+						<span class="tech-tag">Corralón</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/durlock/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de pies madereros y tablares cómputo técnico de pies tablares (p²), metros cúbicos (m³) y peso de flete para comprar tirantes, machimbre y vigas en aserraderos con margen de desperdicio. pies-madereros finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Pies Madereros y Tablares</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🪵</div>
+
+					<p class="project-description">
+						Cómputo técnico de pies tablares (p²), metros cúbicos (m³) y peso de flete para comprar tirantes, machimbre y vigas en aserraderos con margen de desperdicio.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Carpintería</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Hogar</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/pies-madereros/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="calculadora dieta barf (perros y gatos) calculadora de alimentación natural cruda biológicamente adaptada (barf/acba) para perros y gatos. porciones de huesos carnosos, carne, vísceras y lista para la carnicería. dieta-barf salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora Dieta BARF (Perros y Gatos)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🥩</div>
+
+					<p class="project-description">
+						Calculadora de alimentación natural cruda biológicamente adaptada (BARF/ACBA) para perros y gatos. Porciones de huesos carnosos, carne, vísceras y lista para la carnicería.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Mascotas</span>
+						<span class="tech-tag">Nutrición</span>
+						<span class="tech-tag">Veterinaria</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/dieta-barf/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="calculadora de masa madre y pizza napolitana calculadora de porcentaje panadero, hidratación, masa madre activa y cronograma inverso de fermentación para pizza napolitana, pan de masa madre y focaccia. masa-madre gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Masa Madre y Pizza Napolitana</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍞</div>
+
+					<p class="project-description">
+						Calculadora de porcentaje panadero, hidratación, masa madre activa y cronograma inverso de fermentación para pizza napolitana, pan de masa madre y focaccia.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Panadería</span>
+						<span class="tech-tag">Cocina</span>
+						<span class="tech-tag">Pizza</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/masa-madre/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de bebidas, alcohol e hielo calculadora de catering para estimar cerveza, vino, fernet, tragos, gaseosas y bolsas de hielo para fiestas, cumpleaños, asados y casamientos sin que falte ni sobre. bebidas-fiesta finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Bebidas, Alcohol e Hielo</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍹</div>
+
+					<p class="project-description">
+						Calculadora de catering para estimar cerveza, vino, fernet, tragos, gaseosas y bolsas de hielo para fiestas, cumpleaños, asados y casamientos sin que falte ni sobre.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Fiestas</span>
+						<span class="tech-tag">Eventos</span>
+						<span class="tech-tag">Tragos</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/bebidas-fiesta/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="calculadora de barra olímpica y 1rm calculadora visual de carga de discos por lado para barra olímpica con colores oficiales iwf, cálculo de 1rm y series de aproximación para entrenamiento de fuerza. barra-olimpica salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Barra Olímpica y 1RM</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏋️</div>
+
+					<p class="project-description">
+						Calculadora visual de carga de discos por lado para barra olímpica con colores oficiales IWF, cálculo de 1RM y series de aproximación para entrenamiento de fuerza.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Fitness</span>
+						<span class="tech-tag">Gimnasio</span>
+						<span class="tech-tag">Fuerza</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/barra-olimpica/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="calculadora de cerámicos, porcelanato y cajas calculá metros cuadrados, porcentaje de desperdicio según patrón (recto, trabado, diagonal), zócalos, cajas a comprar, bolsas de pegamento y pastina con visualizador interactivo. ceramicos construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Cerámicos, Porcelanato y Cajas</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧱</div>
+
+					<p class="project-description">
+						Calculá metros cuadrados, porcentaje de desperdicio según patrón (recto, trabado, diagonal), zócalos, cajas a comprar, bolsas de pegamento y pastina con visualizador interactivo.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Hogar</span>
+						<span class="tech-tag">Visualizador</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/ceramicos/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de franquicia de aduana argentina calculá la franquicia de equipaje de arca/afip para viajes por ezeiza, aeroparque o pasos terrestres, acumulación familiar, efectos exentos (celulares y laptops rg 4331) y arancel del 50% al dólar oficial bna. aduana finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Franquicia de Aduana Argentina</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧳</div>
+
+					<p class="project-description">
+						Calculá la franquicia de equipaje de ARCA/AFIP para viajes por Ezeiza, Aeroparque o pasos terrestres, acumulación familiar, efectos exentos (celulares y laptops RG 4331) y arancel del 50% al dólar oficial BNA.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Viajes</span>
+						<span class="tech-tag">ARCA / AFIP</span>
+						<span class="tech-tag">Dólar BNA</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/aduana/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="tools" data-search="anotador de truco &amp; cartas anotador digital con los clásicos cuadrados de fósforos para truco (a 30, malas/buenas), continental, tute, chinchón, 10.000 y contador libre. sin instalación y offline. contador deportes, juegos, impresión 3d y utilidades microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Anotador de Truco &amp; Cartas</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🃏</div>
+
+					<p class="project-description">
+						Anotador digital con los clásicos cuadrados de fósforos para Truco (a 30, malas/buenas), Continental, Tute, Chinchón, 10.000 y contador libre. Sin instalación y offline.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">SVG</span>
+						<span class="tech-tag">PWA</span>
+						<span class="tech-tag">Juegos</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/contador/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="asadín — calculadora de asado calculá cuánta carne, chorizos, achuras, carbón y bebidas comprar para tu asado según la cantidad de comensales y apetito de cada invitado. asadin gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Asadín — Calculadora de Asado</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🥩</div>
+
+					<p class="project-description">
+						Calculá cuánta carne, chorizos, achuras, carbón y bebidas comprar para tu asado según la cantidad de comensales y apetito de cada invitado.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Comida</span>
+						<span class="tech-tag">Asado</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/asadin/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="calculadora de picada calculá cuánto fiambre, queso, pan y picoteo comprar para tu picada según la cantidad de personas. genera lista de compras lista para enviar por whatsapp. picada gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Picada</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🧀</div>
+
+					<p class="project-description">
+						Calculá cuánto fiambre, queso, pan y picoteo comprar para tu picada según la cantidad de personas. Genera lista de compras lista para enviar por WhatsApp.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Fiambres</span>
+						<span class="tech-tag">Juntadas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/picada/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="ayce counter contador y tracker de rondas y platos para restaurantes all-you-can-eat, parrillas libres, kbbq y buffet libre con temporizador y consumo promedio. ayce-counter gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">AYCE Counter</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🥢</div>
+
+					<p class="project-description">
+						Contador y tracker de rondas y platos para restaurantes All-You-Can-Eat, parrillas libres, KBBQ y buffet libre con temporizador y consumo promedio.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Buffet</span>
+						<span class="tech-tag">Tracker</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/ayce-counter/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="tools" data-search="número de semana iso calculadora y buscador de semana del año según norma iso 8601. averiguá qué semana es hoy o convertí fechas a números de semana de cualquier año. isoweek deportes, juegos, impresión 3d y utilidades microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Número de Semana ISO</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Online</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">📅</div>
+
+					<p class="project-description">
+						Calculadora y buscador de semana del año según norma ISO 8601. Averiguá qué semana es hoy o convertí fechas a números de semana de cualquier año.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">ISO 8601</span>
+						<span class="tech-tag">Productividad</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/isoweek/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="travel" data-search="ruleta de premios online ruleta aleatoria personalizable para sorteos, toma de decisiones y juegos de fiesta. ingresá opciones y girá con animación física y selector al azar. spin-wheel viajes, vehículos y movilidad microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Ruleta de Premios Online</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Online</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🎡</div>
+
+					<p class="project-description">
+						Ruleta aleatoria personalizable para sorteos, toma de decisiones y juegos de fiesta. Ingresá opciones y girá con animación física y selector al azar.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Canvas</span>
+						<span class="tech-tag">Juegos</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/spin-wheel/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="pizza dough &amp; party calculator (internacional) calculadora internacional de masa de pizza (napolitana avpn, ny style, detroit) con porcentaje panadero, curva de levadura por temperatura ambiente y cálculo para eventos. pizza-calculator gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Pizza Dough & Party Calculator (Internacional)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍕</div>
+
+					<p class="project-description">
+						Calculadora internacional de masa de pizza (Napolitana AVPN, NY Style, Detroit) con porcentaje panadero, curva de levadura por temperatura ambiente y cálculo para eventos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Panadería</span>
+						<span class="tech-tag">Pizza</span>
+						<span class="tech-tag">Fermentación</span>
+						<span class="tech-tag">10 Idiomas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/pizza-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="barbell plate &amp; warmup calculator (lbs / kg) calculadora visual de discos para barra olímpica en libras (45 lb) y kilos (20 kg) con estimador de 1rm (epley/brzycki) y series de calentamiento progresivo. barbell-calculator salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Barbell Plate & Warmup Calculator (Lbs / Kg)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏋️</div>
+
+					<p class="project-description">
+						Calculadora visual de discos para barra olímpica en libras (45 lb) y kilos (20 kg) con estimador de 1RM (Epley/Brzycki) y series de calentamiento progresivo.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Powerlifting</span>
+						<span class="tech-tag">Fuerza</span>
+						<span class="tech-tag">1RM</span>
+						<span class="tech-tag">10 Idiomas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/barbell-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="3d print cost &amp; pricing calculator (usd/eur) calculadora internacional de costos y presupuestos de impresión 3d en usd/eur: costo por gramo de filamento, consumo eléctrico en kwh, amortización de máquina y margen comercial. 3d-print-cost finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">3D Print Cost & Pricing Calculator (USD/EUR)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🖨️</div>
+
+					<p class="project-description">
+						Calculadora internacional de costos y presupuestos de impresión 3D en USD/EUR: costo por gramo de filamento, consumo eléctrico en kWh, amortización de máquina y margen comercial.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Impresión 3D</span>
+						<span class="tech-tag">FDM / SLA</span>
+						<span class="tech-tag">Presupuestos</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/3d-print-cost/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="coffee golden ratio &amp; pour-over timer calculadora internacional de ratio dorado de café de especialidad (1:15 a 1:18) con temporizador de pre-infusión (bloom) y vertidos para v60, chemex, aeropress y espresso. coffee-ratio gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Coffee Golden Ratio & Pour-Over Timer</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">☕</div>
+
+					<p class="project-description">
+						Calculadora internacional de ratio dorado de café de especialidad (1:15 a 1:18) con temporizador de pre-infusión (bloom) y vertidos para V60, Chemex, AeroPress y Espresso.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Café Especialidad</span>
+						<span class="tech-tag">Barista</span>
+						<span class="tech-tag">Timer</span>
+						<span class="tech-tag">10 Idiomas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/coffee-ratio/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="health" data-search="dog age &amp; calorie calculator (veterinaria) conversor científico de edad canina a años humanos según curva epigenética y peso de raza, con cálculo de requerimiento energético diario (rer/mer) en kilocalorías. dog-age-calculator salud, fitness y mascotas microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Dog Age & Calorie Calculator (Veterinaria)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🐕</div>
+
+					<p class="project-description">
+						Conversor científico de edad canina a años humanos según curva epigenética y peso de raza, con cálculo de requerimiento energético diario (RER/MER) en kilocalorías.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Veterinaria</span>
+						<span class="tech-tag">Mascotas</span>
+						<span class="tech-tag">Nutrición</span>
+						<span class="tech-tag">PWA</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/dog-age-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="freelance rate &amp; project pricing calculator calculá tu tarifa mínima por hora, día y proyecto como freelancer o contractor a partir de tu ingreso neto objetivo, vacaciones, gastos de software, impuestos y horas facturables. freelance-rate-calculator finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Freelance Rate & Project Pricing Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💻</div>
+
+					<p class="project-description">
+						Calculá tu tarifa mínima por hora, día y proyecto como freelancer o contractor a partir de tu ingreso neto objetivo, vacaciones, gastos de software, impuestos y horas facturables.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Freelance</span>
+						<span class="tech-tag">Consultoría</span>
+						<span class="tech-tag">Contractor</span>
+						<span class="tech-tag">Finanzas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/freelance-rate-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="bbq meat &amp; smoked brisket calculator calculadora de carnes ahumadas (brisket, pulled pork, ribs, burgers) y guarniciones por invitado contemplando la merma del 35–40% por cocción lenta en ahumador. bbq-calculator gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">BBQ Meat & Smoked Brisket Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍖</div>
+
+					<p class="project-description">
+						Calculadora de carnes ahumadas (Brisket, Pulled Pork, Ribs, Burgers) y guarniciones por invitado contemplando la merma del 35–40% por cocción lenta en ahumador.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">BBQ</span>
+						<span class="tech-tag">Ahumados</span>
+						<span class="tech-tag">Eventos</span>
+						<span class="tech-tag">Catering</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/bbq-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="drywall sheet, mud &amp; screw estimator (imperial) estimador de paneles de yeso (4x8, 4x10, 4x12 pies), montantes a 16&quot; o 24&quot; oc, baldes de masilla, rollos de cinta y tornillos para remodelación en seco. drywall-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Drywall Sheet, Mud & Screw Estimator (Imperial)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🔨</div>
+
+					<p class="project-description">
+						Estimador de paneles de yeso (4x8, 4x10, 4x12 pies), montantes a 16" o 24" OC, baldes de masilla, rollos de cinta y tornillos para remodelación en seco.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Drywall</span>
+						<span class="tech-tag">Remodelación</span>
+						<span class="tech-tag">Imperial</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/drywall-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="wedding &amp; open bar alcohol calculator planificador de botellas, cajas y barriles para bodas y barra libre: vino, brindis con champagne, cerveza, destilados (750ml/1.75l), mixers, cristalería y hielo. wedding-drink-calculator gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Wedding & Open Bar Alcohol Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🥂</div>
+
+					<p class="project-description">
+						Planificador de botellas, cajas y barriles para bodas y barra libre: vino, brindis con champagne, cerveza, destilados (750ml/1.75L), mixers, cristalería y hielo.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Casamientos</span>
+						<span class="tech-tag">Barra Libre</span>
+						<span class="tech-tag">Eventos</span>
+						<span class="tech-tag">Catering</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/wedding-drink-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="tile square footage, grout &amp; thinset calculator calculadora de superficie en sq ft / m², cajas de revestimiento, desperdicio por patrón (espiga, trabado, diagonal), bolsas de mortero según llana dentada y pastina. tile-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Tile Square Footage, Grout & Thinset Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">📐</div>
+
+					<p class="project-description">
+						Calculadora de superficie en sq ft / m², cajas de revestimiento, desperdicio por patrón (espiga, trabado, diagonal), bolsas de mortero según llana dentada y pastina.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Pisos</span>
+						<span class="tech-tag">Revestimientos</span>
+						<span class="tech-tag">Obra</span>
+						<span class="tech-tag">DIY</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/tile-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="auto loan early payoff &amp; amortization calculator simulador de cancelación anticipada de préstamos prendarios y automotrices: compará pagos mensuales extra y adelantos de capital para ver meses e intereses ahorrados. car-payoff-calculator finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Auto Loan Early Payoff & Amortization Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚘</div>
+
+					<p class="project-description">
+						Simulador de cancelación anticipada de préstamos prendarios y automotrices: compará pagos mensuales extra y adelantos de capital para ver meses e intereses ahorrados.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Préstamo Auto</span>
+						<span class="tech-tag">Amortización</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">Deuda</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/car-payoff-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="credit card payoff (snowball vs. avalanche) estrategia de desendeudamiento de tarjetas de crédito: compará el método bola de nieve (menor saldo) vs. avalancha (mayor tasa apr) y transferencia de saldos. credit-card-payoff finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Credit Card Payoff (Snowball vs. Avalanche)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💳</div>
+
+					<p class="project-description">
+						Estrategia de desendeudamiento de tarjetas de crédito: compará el método Bola de Nieve (menor saldo) vs. Avalancha (mayor tasa APR) y transferencia de saldos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Finanzas Personales</span>
+						<span class="tech-tag">Tarjetas</span>
+						<span class="tech-tag">APR</span>
+						<span class="tech-tag">Deuda</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/credit-card-payoff/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="insurance deductible break-even analyzer analizador matemático de punto de equilibrio (break-even) para franquicias y deducibles de seguro automotor y hogar según ahorro anual de prima y riesgo de siniestro. insurance-deductible finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Insurance Deductible Break-Even Analyzer</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🛡️</div>
+
+					<p class="project-description">
+						Analizador matemático de punto de equilibrio (break-even) para franquicias y deducibles de seguro automotor y hogar según ahorro anual de prima y riesgo de siniestro.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Seguros</span>
+						<span class="tech-tag">Franquicia</span>
+						<span class="tech-tag">Riesgo</span>
+						<span class="tech-tag">Finanzas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/insurance-deductible/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="rent vs. buy home breakeven calculator modelá el año exacto de equilibrio patrimonial entre alquilar e invertir el anticipo en el s&amp;p 500 vs. comprar vivienda con crédito hipotecario, expensas e impuestos. rent-vs-buy-calculator finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Rent vs. Buy Home Breakeven Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🏡</div>
+
+					<p class="project-description">
+						Modelá el año exacto de equilibrio patrimonial entre alquilar e invertir el anticipo en el S&P 500 vs. comprar vivienda con crédito hipotecario, expensas e impuestos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Inmobiliario</span>
+						<span class="tech-tag">Hipoteca</span>
+						<span class="tech-tag">Inversiones</span>
+						<span class="tech-tag">Patrimonio</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/rent-vs-buy-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="concrete cubic yards &amp; premix bag calculator calculá yardas cúbicas, metros cúbicos, camiones mixer y bolsas de hormigón premezclado de 40/60/80 lb para plateas, veredas, zapatas, columnas y escaleras. concrete-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Concrete Cubic Yards & Premix Bag Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚧</div>
+
+					<p class="project-description">
+						Calculá yardas cúbicas, metros cúbicos, camiones mixer y bolsas de hormigón premezclado de 40/60/80 lb para plateas, veredas, zapatas, columnas y escaleras.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Hormigón</span>
+						<span class="tech-tag">Obra Civil</span>
+						<span class="tech-tag">Construcción</span>
+						<span class="tech-tag">Cálculo</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/concrete-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="travel" data-search="moving truck size &amp; packing box calculator estimador de volumen de mudanza en pies/metros cúbicos para elegir el camión ideal (10ft a 26ft) y calcular cajas chicas, medianas, grandes, roperos y rollos de film. moving-truck-calculator viajes, vehículos y movilidad microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Moving Truck Size & Packing Box Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🚚</div>
+
+					<p class="project-description">
+						Estimador de volumen de mudanza en pies/metros cúbicos para elegir el camión ideal (10ft a 26ft) y calcular cajas chicas, medianas, grandes, roperos y rollos de film.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Mudanzas</span>
+						<span class="tech-tag">Logística</span>
+						<span class="tech-tag">Volumen</span>
+						<span class="tech-tag">Hogar</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/moving-truck-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="ac btu, mini-split tonnage &amp; seer2 calculator dimensionamiento térmico de aire acondicionado y mini-splits en btu/h y toneladas de refrigeración según volumen, clima, insolación, aislamiento y eficiencia seer2. ac-btu-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">AC BTU, Mini-Split Tonnage & SEER2 Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">❄️</div>
+
+					<p class="project-description">
+						Dimensionamiento térmico de aire acondicionado y mini-splits en BTU/h y toneladas de refrigeración según volumen, clima, insolación, aislamiento y eficiencia SEER2.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Climatización</span>
+						<span class="tech-tag">HVAC</span>
+						<span class="tech-tag">BTU / Toneladas</span>
+						<span class="tech-tag">Energía</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/ac-btu-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="mulch, topsoil &amp; gravel calculator (paisajismo) calculadora de paisajismo y jardinería: estimá yardas cúbicas a granel, bolsas de 2 pies cúbicos y peso en toneladas de corteza (mulch), tierra negra, compost y grava. mulch-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Mulch, Topsoil & Gravel Calculator (Paisajismo)</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🌱</div>
+
+					<p class="project-description">
+						Calculadora de paisajismo y jardinería: estimá yardas cúbicas a granel, bolsas de 2 pies cúbicos y peso en toneladas de corteza (mulch), tierra negra, compost y grava.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Paisajismo</span>
+						<span class="tech-tag">Jardinería</span>
+						<span class="tech-tag">Áridos</span>
+						<span class="tech-tag">Exterior</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/mulch-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="salary to hourly &amp; w-2 vs. 1099 converter conversor de salario anual a tarifa por hora, quincenal y mensual en ee.uu., con comparador de compensación equivalente entre empleado w-2 y contractor 1099. salary-to-hourly finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Salary to Hourly & W-2 vs. 1099 Converter</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💵</div>
+
+					<p class="project-description">
+						Conversor de salario anual a tarifa por hora, quincenal y mensual en EE.UU., con comparador de compensación equivalente entre empleado W-2 y contractor 1099.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Sueldos</span>
+						<span class="tech-tag">W-2 vs 1099</span>
+						<span class="tech-tag">Contractor</span>
+						<span class="tech-tag">Finanzas</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/salary-to-hourly/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="diy" data-search="interior &amp; exterior paint gallon calculator calculadora de galones y litros de pintura de pared, cielorraso, zócalos e imprimación descontando puertas y ventanas según porosidad de superficie y manos. paint-calculator construcción, hogar, solar y diy microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Interior & Exterior Paint Gallon Calculator</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🎨</div>
+
+					<p class="project-description">
+						Calculadora de galones y litros de pintura de pared, cielorraso, zócalos e imprimación descontando puertas y ventanas según porosidad de superficie y manos.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Pinturería</span>
+						<span class="tech-tag">Hogar</span>
+						<span class="tech-tag">Remodelación</span>
+						<span class="tech-tag">DIY</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/paint-calculator/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="finance" data-search="calculadora de dólar tarjeta, streaming y ahorro mep calculadora en vivo para consumos en dólares con tarjeta, viajes (brasil, uruguay) y plataformas de streaming con desglose de percepción arca 30% y comparador de ahorro pagando con dólar mep. dolar-tarjeta finanzas y economía argentina microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora de Dólar Tarjeta, Streaming y Ahorro MEP</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">💳</div>
+
+					<p class="project-description">
+						Calculadora en vivo para consumos en dólares con tarjeta, viajes (Brasil, Uruguay) y plataformas de streaming con desglose de percepción ARCA 30% y comparador de ahorro pagando con Dólar MEP.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Finanzas</span>
+						<span class="tech-tag">Dólar Tarjeta</span>
+						<span class="tech-tag">Dólar MEP</span>
+						<span class="tech-tag">Viajes</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/dolar-tarjeta/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+<div class="project-card" data-tier="microapp" data-cat="food" data-search="calculadora air fryer &amp; conversor de horno convierte recetas de horno convencional y por convección a temperatura y tiempo de freidora de aire (°f / °c), con presets para papas, alitas, carnes y timer integrado con alerta para agitar. air-fryer-converter gastronomía, reuniones y eventos microapp">
+					<div class="project-header">
+						<div>
+							<h3 class="project-title">Calculadora Air Fryer & Conversor de Horno</h3>
+						</div>
+						<div class="project-badges">
+							<div class="project-year">2026</div>
+							<div class="status-badge status-active">Live</div>
+						</div>
+					</div>
+
+					<div class="project-emoji">🍟</div>
+
+					<p class="project-description">
+						Convierte recetas de horno convencional y por convección a temperatura y tiempo de freidora de aire (°F / °C), con presets para papas, alitas, carnes y timer integrado con alerta para agitar.
+					</p>
+
+					<div class="project-tech"><span class="kind-badge kind-microapp">Microapp</span>
+						<span class="tech-tag">Cocina</span>
+						<span class="tech-tag">Conversor Horno</span>
+						<span class="tech-tag">Temporizador</span>
+						<span class="tech-tag">Air Fryer</span>
+					</div>
+
+					<div class="project-links">
+						<a href="https://sebiglesias.com.ar/air-fryer-converter/" class="project-link" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+							</svg>
+							Probalo
+						</a>
+					</div>
+				</div>
+        </div>
+      </section>
+
+      <section class="dir-index-section" id="extended-index" aria-labelledby="ext-index-heading">
+        <div class="dir-subhead">
+          <h2 id="ext-index-heading">Más calculadoras y herramientas</h2>
+          <span class="dir-section-count">156</span>
+        </div>
+        <div class="dir-accordion">
+          
+        <details class="dir-disclosure" data-disc-cat="diy">
+          <summary>🛠️ Construcción, Hogar, Solar y DIY<span class="dir-disclosure-badge">45</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/calculadora-ovulacion/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de ovulación y días fértiles">Calculadora de Ovulación y Días Fértiles</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/ovulation-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="ovulation calculator &amp; fertile window tracker (free)">Ovulation Calculator &amp; Fertile Window Tracker (Free)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/bingo-card-generator/" target="_blank" rel="noopener noreferrer" data-index-search="printable bingo card generator (pdf)">Printable Bingo Card Generator (PDF)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/wifi-qr-sign/" target="_blank" rel="noopener noreferrer" data-index-search="printable wifi qr code sign generator (pdf)">Printable WiFi QR Code Sign Generator (PDF)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/printable-sudoku/" target="_blank" rel="noopener noreferrer" data-index-search="printable sudoku pdf generator">Printable Sudoku PDF Generator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pastina/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de pastina y pegamento cerámico">Calculadora de Pastina y Pegamento Cerámico</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carpas-eventos/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de carpas para eventos">Calculadora de Carpas para Eventos</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/revoque/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de revoque">Calculadora de Revoque</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/barndominium-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="barndominium cost calculator">Barndominium Cost Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/camper-insulation-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="camper van insulation calculator">Camper Van Insulation Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/car-audio-amplifier-wire-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="car audio amplifier wire &amp; fuse calculator">Car Audio Amplifier Wire &amp; Fuse Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/cold-plunge-chiller-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="cold plunge water chiller &amp; btu sizing calculator">Cold Plunge Water Chiller &amp; BTU Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/compost-c-to-n-ratio-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="compost carbon to nitrogen ratio calculator">Compost Carbon to Nitrogen Ratio Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/concrete-footing-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="concrete footing &amp; sonotube calculator">Concrete Footing &amp; Sonotube Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/crawlspace-vapor-barrier-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="crawlspace vapor barrier calculator">Crawlspace Vapor Barrier Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/culvert-pipe-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="driveway culvert pipe sizing calculator">Driveway Culvert Pipe Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/dc-to-dc-charger-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="dc to dc battery charger calculator">DC to DC Battery Charger Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/deck-board-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="deck board calculator">Deck Board Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/french-drain-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="french drain gravel &amp; pipe calculator">French Drain Gravel &amp; Pipe Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/french-drain-slope-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="french drain slope &amp; elevation grade calculator">French Drain Slope &amp; Elevation Grade Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/generator-fuel-run-time-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="generator fuel consumption &amp; run time calculator">Generator Fuel Consumption &amp; Run Time Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/generator-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="generator sizing calculator">Generator Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/gutter-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="gutter size &amp; downspout calculator">Gutter Size &amp; Downspout Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/inverter-cable-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="inverter cable &amp; fuse sizing calculator">Inverter Cable &amp; Fuse Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/laser-engraver-air-assist-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="laser engraver air assist cfm &amp; pressure calculator">Laser Engraver Air Assist CFM &amp; Pressure Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/lawn-aeration-sand-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="lawn sand leveling calculator">Lawn Sand Leveling Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/metal-roofing-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="metal roofing calculator">Metal Roofing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/mppt-wire-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="solar pv wire size &amp; voltage drop calculator">Solar PV Wire Size &amp; Voltage Drop Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/paver-base-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="paver base calculator">Paver Base Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pond-liner-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="pond liner size calculator">Pond Liner Size Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pool-volume-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="swimming pool volume &amp; chemical sizing calculator">Swimming Pool Volume &amp; Chemical Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/retaining-wall-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="retaining wall block &amp; gravel calculator">Retaining Wall Block &amp; Gravel Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/rv-solar-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="rv solar panel roof sizing calculator">RV Solar Panel Roof Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/sandblasting-cfm-compressor-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="sandblasting nozzle cfm &amp; air compressor sizing calculator">Sandblasting Nozzle CFM &amp; Air Compressor Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/sauna-heater-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="sauna heater sizing calculator">Sauna Heater Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/shed-lumber-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="shed framing &amp; lumber calculator">Shed Framing &amp; Lumber Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/sod-grass-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="sod grass &amp; pallet calculator">Sod Grass &amp; Pallet Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/solar-battery-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="off-grid solar battery bank &amp; inverter calculator">Off-Grid Solar Battery Bank &amp; Inverter Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/spray-foam-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="spray foam insulation calculator">Spray Foam Insulation Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/stair-stringer-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="stair stringer calculator">Stair Stringer Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/starlink-power-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="starlink power consumption calculator">Starlink Power Consumption Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/subfloor-screw-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="subfloor screw &amp; plywood calculator">Subfloor Screw &amp; Plywood Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/topsoil-yardage-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="topsoil yardage calculator">Topsoil Yardage Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/well-pump-solar-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="solar well pump sizing calculator">Solar Well Pump Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/wire-gauge-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="12v wire size &amp; voltage drop calculator">12V Wire Size &amp; Voltage Drop Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="finance">
+          <summary>💰 Finanzas y Economía Argentina<span class="dir-disclosure-badge">12</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/transferencia-moto/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de transferencia de moto 2026">Calculadora de Transferencia de Moto 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/fondo-desempleo/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de fondo de desempleo anses 2026">Calculadora de Fondo de Desempleo ANSES 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/cuando-cobro/" target="_blank" rel="noopener noreferrer" data-index-search="¿cuándo cobro anses? 2026">¿Cuándo Cobro ANSES? 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/dolar-mep/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora dólar mep hoy">Calculadora Dólar MEP Hoy</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/mortgage-extra-payment/" target="_blank" rel="noopener noreferrer" data-index-search="mortgage extra payment calculator">Mortgage Extra Payment Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/cd-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="cd calculator">CD Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/stripe-fee-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="stripe fee calculator">Stripe Fee Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pago-minimo-tarjeta/" target="_blank" rel="noopener noreferrer" data-index-search="simulador de pago mínimo de tarjeta 2026">Simulador de Pago Mínimo de Tarjeta 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/recategorizacion-monotributo/" target="_blank" rel="noopener noreferrer" data-index-search="simulador recategorización monotributo arca 2026/2027">Simulador Recategorización Monotributo ARCA 2026/2027</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/aguinaldo-ganancias/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora aguinaldo y ganancias diciembre 2026">Calculadora Aguinaldo y Ganancias Diciembre 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/air-suspension-tank-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="air suspension tank fill time calculator">Air Suspension Tank Fill Time Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/mig-tig-gas-tank-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="mig &amp; tig welding shielding gas cylinder run-time calculator">MIG &amp; TIG Welding Shielding Gas Cylinder Run-Time Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="food">
+          <summary>🍕 Gastronomía, Reuniones y Eventos<span class="dir-disclosure-badge">11</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/conversor-cocina/" target="_blank" rel="noopener noreferrer" data-index-search="conversor de cocina: tazas a gramos, cucharadas y repostería">Conversor de Cocina: Tazas a Gramos, Cucharadas y Repostería</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tapas-counter/" target="_blank" rel="noopener noreferrer" data-index-search="contador de tapas, pinchos y cañas">Contador de Tapas, Pinchos y Cañas</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/dim-sum-counter/" target="_blank" rel="noopener noreferrer" data-index-search="dim sum &amp; yum cha basket counter">Dim Sum &amp; Yum Cha Basket Counter</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/taco-counter/" target="_blank" rel="noopener noreferrer" data-index-search="contador de tacos y orden de taquería">Contador de Tacos y Orden de Taquería</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pata-flambeada/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de pata flambeada 2026">Calculadora de Pata Flambeada 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/hamburguesas/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de hamburguesas y smash burgers">Calculadora de Hamburguesas y Smash Burgers</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/mesa-dulce/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de mesa dulce y torta por persona">Calculadora de Mesa Dulce y Torta por Persona</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/choripanes/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de choripanes">Calculadora de Choripanes</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/pastas-caseras/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de pastas y ñoquis">Calculadora de Pastas y Ñoquis</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/taco-bar/" target="_blank" rel="noopener noreferrer" data-index-search="taco bar party calculator">Taco Bar Party Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/trailer-towing-capacity-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="trailer towing capacity &amp; tongue weight calculator">Trailer Towing Capacity &amp; Tongue Weight Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="health">
+          <summary>🏃 Salud, Fitness y Mascotas<span class="dir-disclosure-badge">8</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/calculadora-calorias/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de calorías diarias y macros (tmb &amp; déficit calórico)">Calculadora de Calorías Diarias y Macros (TMB &amp; Déficit Calórico)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tdee-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="tdee calculator">TDEE Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/caffeine-half-life-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="caffeine half-life &amp; bedtime sleep clearance calculator">Caffeine Half-Life &amp; Bedtime Sleep Clearance Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/creatine-loading-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="creatine monohydrate dosage &amp; loading protocol calculator">Creatine Monohydrate Dosage &amp; Loading Protocol Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/ghk-cu-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="ghk-cu copper peptide reconstitution &amp; dosage calculator">GHK-Cu Copper Peptide Reconstitution &amp; Dosage Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/intermittent-fasting-ketone-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="intermittent fasting metabolic phase &amp; ketone stage calculator">Intermittent Fasting Metabolic Phase &amp; Ketone Stage Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/peptide-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="peptide reconstitution &amp; syringe calculator">Peptide Reconstitution &amp; Syringe Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/red-light-therapy-dose-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="red light therapy dose calculator">Red Light Therapy Dose Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="travel">
+          <summary>✈️ Viajes, Vehículos y Movilidad<span class="dir-disclosure-badge">12</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker">Carry-On &amp; Personal Item Size Checker</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison">Tire Size Calculator &amp; Wheel Comparison</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/gnc/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora gnc vs nafta 2026">Calculadora GNC vs Nafta 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/peajes-argentina/" target="_blank" rel="noopener noreferrer" data-index-search="calculadora de peajes argentina 2026">Calculadora de Peajes Argentina 2026</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/boat-propeller-pitch-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="boat propeller pitch &amp; speed calculator">Boat Propeller Pitch &amp; Speed Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/fuel-injector-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="fuel injector sizing calculator">Fuel Injector Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/gear-ratio-tire-size-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="gear ratio &amp; tire size calculator">Gear Ratio &amp; Tire Size Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/marine-dual-battery-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="boat dual battery &amp; acr isolator calculator">Boat Dual Battery &amp; ACR Isolator Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/trolling-motor-thrust-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="trolling motor thrust &amp; shaft length calculator">Trolling Motor Thrust &amp; Shaft Length Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/turbo-cfm-airflow-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="turbo cfm airflow &amp; sizing calculator">Turbo CFM Airflow &amp; Sizing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/wheel-spacer-offset-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="wheel offset &amp; spacer calculator">Wheel Offset &amp; Spacer Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/winch-capacity-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="4x4 recovery winch capacity calculator">4x4 Recovery Winch Capacity Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="tools">
+          <summary>🎮 Deportes, Juegos, Impresión 3D y Utilidades<span class="dir-disclosure-badge">8</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/quini-6/" target="_blank" rel="noopener noreferrer" data-index-search="controlar boleta quini 6 y resultados oficiales">Controlar Boleta Quini 6 y Resultados Oficiales</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/anotador-truco/" target="_blank" rel="noopener noreferrer" data-index-search="anotador de truco online (15 y 30 puntos)">Anotador de Truco Online (15 y 30 Puntos)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/calendario-2027/" target="_blank" rel="noopener noreferrer" data-index-search="calendario 2027 argentina con feriados">Calendario 2027 Argentina con Feriados</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/drip-irrigation-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="drip irrigation flow &amp; tubing calculator">Drip Irrigation Flow &amp; Tubing Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/electrolyte-hydration-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="sweat rate &amp; electrolyte replacement calculator (na, k, mg)">Sweat Rate &amp; Electrolyte Replacement Calculator (Na, K, Mg)</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/epoxy-pigment-ratio-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="epoxy resin pigment ratio &amp; tint loading calculator">Epoxy Resin Pigment Ratio &amp; Tint Loading Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/epoxy-resin-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="epoxy resin calculator">Epoxy Resin Calculator</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/fire-pit-ring-calculator/" target="_blank" rel="noopener noreferrer" data-index-search="fire pit ring &amp; block calculator">Fire Pit Ring &amp; Block Calculator</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="travel">
+          <summary>✈️ Carry-On por Aerolínea<span class="dir-disclosure-badge">30</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid compact">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/aerolineas-argentinas.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: aerolineas argentinas">Aerolineas Argentinas</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/air-canada.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: air canada">Air Canada</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/air-europa.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: air europa">Air Europa</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/air-france.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: air france">Air France</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/american-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: american airlines">American Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/avianca.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: avianca">Avianca</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/azul.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: azul">Azul</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/british-airways.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: british airways">British Airways</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/copa-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: copa airlines">Copa Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/delta-air-lines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: delta air lines">Delta Air Lines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/easyjet.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: easyjet">Easyjet</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/emirates.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: emirates">Emirates</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/flybondi.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: flybondi">Flybondi</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/frontier-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: frontier airlines">Frontier Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/gol.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: gol">Gol</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/iberia.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: iberia">Iberia</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/jetblue.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: jetblue">Jetblue</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/jetsmart.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: jetsmart">Jetsmart</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/klm.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: klm">Klm</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/latam.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: latam">Latam</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/lufthansa.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: lufthansa">Lufthansa</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/qantas.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: qantas">Qantas</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/qatar-airways.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: qatar airways">Qatar Airways</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/ryanair.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: ryanair">Ryanair</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/southwest-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: southwest airlines">Southwest Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/spirit-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: spirit airlines">Spirit Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/turkish-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: turkish airlines">Turkish Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/united-airlines.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: united airlines">United Airlines</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/vueling.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: vueling">Vueling</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/carry-on-checker/airlines/wizz-air.html" target="_blank" rel="noopener noreferrer" data-index-search="carry-on &amp; personal item size checker: wizz air">Wizz Air</a>
+            </div>
+          </div>
+        </details>
+        <details class="dir-disclosure" data-disc-cat="travel">
+          <summary>🛞 Comparador de Neumáticos<span class="dir-disclosure-badge">30</span></summary>
+          <div class="dir-disclosure-body">
+            <div class="dir-link-grid compact">
+              <a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/175-65r14-vs-185-65r14.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 175 65r14 vs 185 65r14">175 65R14 VS 185 65R14</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/175-70r14-vs-185-65r14.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 175 70r14 vs 185 65r14">175 70R14 VS 185 65R14</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/185-60r15-vs-195-55r15.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 185 60r15 vs 195 55r15">185 60R15 VS 195 55R15</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/185-65r15-vs-195-65r15.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 185 65r15 vs 195 65r15">185 65R15 VS 195 65R15</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/195-55r16-vs-205-55r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 195 55r16 vs 205 55r16">195 55R16 VS 205 55R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/195-65r15-vs-205-55r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 195 65r15 vs 205 55r16">195 65R15 VS 205 55R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/195-65r15-vs-205-65r15.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 195 65r15 vs 205 65r15">195 65R15 VS 205 65R15</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/205-55r16-vs-205-60r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 205 55r16 vs 205 60r16">205 55R16 VS 205 60R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/205-55r16-vs-215-55r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 205 55r16 vs 215 55r16">205 55R16 VS 215 55R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/205-55r16-vs-225-45r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 205 55r16 vs 225 45r17">205 55R16 VS 225 45R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/215-45r17-vs-225-45r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 215 45r17 vs 225 45r17">215 45R17 VS 225 45R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/215-50r17-vs-225-50r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 215 50r17 vs 225 50r17">215 50R17 VS 225 50R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/215-55r17-vs-225-55r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 215 55r17 vs 225 55r17">215 55R17 VS 225 55R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/215-60r16-vs-225-60r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 215 60r16 vs 225 60r16">215 60R16 VS 225 60R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-40r18-vs-225-45r18.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 40r18 vs 225 45r18">225 40R18 VS 225 45R18</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-40r18-vs-235-40r18.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 40r18 vs 235 40r18">225 40R18 VS 235 40R18</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-45r17-vs-225-50r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 45r17 vs 225 50r17">225 45R17 VS 225 50R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-45r17-vs-235-45r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 45r17 vs 235 45r17">225 45R17 VS 235 45R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-60r17-vs-225-65r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 60r17 vs 225 65r17">225 60R17 VS 225 65R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/225-65r17-vs-235-65r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 225 65r17 vs 235 65r17">225 65R17 VS 235 65R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/235-55r18-vs-235-60r18.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 235 55r18 vs 235 60r18">235 55R18 VS 235 60R18</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/235-60r18-vs-245-60r18.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 235 60r18 vs 245 60r18">235 60R18 VS 245 60R18</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/245-40r19-vs-255-35r19.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 245 40r19 vs 255 35r19">245 40R19 VS 255 35R19</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/245-45r18-vs-245-40r18.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 245 45r18 vs 245 40r18">245 45R18 VS 245 40R18</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/245-75r16-vs-265-75r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 245 75r16 vs 265 75r16">245 75R16 VS 265 75R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/255-70r16-vs-265-70r16.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 255 70r16 vs 265 70r16">255 70R16 VS 265 70R16</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/265-65r17-vs-265-70r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 265 65r17 vs 265 70r17">265 65R17 VS 265 70R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/265-70r17-vs-285-70r17.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 265 70r17 vs 285 70r17">265 70R17 VS 285 70R17</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/275-55r20-vs-275-60r20.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 275 55r20 vs 275 60r20">275 55R20 VS 275 60R20</a>
+<a class="dir-index-link" href="https://sebiglesias.com.ar/tire-size-calculator/compare/275-60r20-vs-285-60r20.html" target="_blank" rel="noopener noreferrer" data-index-search="tire size calculator &amp; wheel comparison: 275 60r20 vs 285 60r20">275 60R20 VS 285 60R20</a>
+            </div>
+          </div>
+        </details>
+        </div>
+      </section>
+
+      <div id="dir-empty" class="dir-empty is-filtered-out">Sin resultados para tu búsqueda.</div>
+    </div>
+  </main>
+  <footer class="d-flex flex-column align-items-center py-3 mb-4 px-4 border-top">
+	<ul class="nav justify-content-center flex-wrap">
+		<li class="nav-item"><a class="nav-link text-muted" href="#resume">Currículum</a></li>
+		<li>
+			<a class="nav-link text-muted" href="https://www.linkedin.com/in/sebiglesias" aria-label="Sebastián Iglesias en LinkedIn">
+				Linkedin
+				<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+					<path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"></path>
+				</svg>
+			</a>
+		</li>
+		<li>
+			<a class="nav-link text-muted" href="https://github.com/sebiglesias" aria-label="Sebastián Iglesias en GitHub">
+				Github
+				<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16" aria-hidden="true">
+					<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+				</svg>
+			</a>
+		</li>
+		<li>
+			<a class="nav-link text-muted" href="/assets/en/cv.pdf" title="Download resume in English (PDF)">
+				&#127468;&#127463;
+				Resume
+			</a>
+		</li>
+		<li class="nav-item"><a class="nav-link text-muted" href="/assets/es/cv.pdf" title="Descargar currículum en español (PDF)">
+			&#127462;&#127479;
+			CV
+		</a></li>
+	</ul>
+	<a class="nav-link text-muted small mt-1" itemprop="URL" href="https://sebiglesias.com.ar/es/">https://sebiglesias.com.ar/es/</a>
+</footer>
+  <script src="/js/nav.js" defer></script>
+  <script>
+  (() => {
+    const input = document.getElementById('dir-search');
+    const tierBtns = Array.from(document.querySelectorAll('.tier-btn'));
+    const catBtns = Array.from(document.querySelectorAll('.dir-filter-btn'));
+    const cards = Array.from(document.querySelectorAll('.project-card[data-tier]'));
+    const disclosures = Array.from(document.querySelectorAll('.dir-disclosure'));
+    const extBlock = document.getElementById('extended-index');
+    const countEl = document.getElementById('dir-count');
+    const emptyEl = document.getElementById('dir-empty');
+
+    let activeTier = 'all';
+    let activeCat = 'all';
+
+    function applyFilter() {
+      const q = (input.value || '').trim().toLowerCase();
+      let shownCards = 0;
+      let shownLinks = 0;
+
+      cards.forEach((card) => {
+        const tierOk = activeTier === 'all' || card.dataset.tier === activeTier;
+        const catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+        const qOk = !q || (card.dataset.search || '').includes(q);
+        const show = tierOk && catOk && qOk;
+        card.classList.toggle('is-filtered-out', !show);
+        if (show) shownCards++;
+      });
+
+      const showIndexTier = activeTier !== 'notable';
+      disclosures.forEach((det) => {
+        const catOk = activeCat === 'all' || det.dataset.discCat === activeCat;
+        const links = Array.from(det.querySelectorAll('.dir-index-link'));
+        let matchCount = 0;
+        links.forEach((a) => {
+          const qOk = !q || (a.dataset.indexSearch || '').includes(q);
+          const show = showIndexTier && catOk && qOk;
+          a.classList.toggle('is-filtered-out', !show);
+          if (show) { matchCount++; shownLinks++; }
+        });
+        det.classList.toggle('is-filtered-out', matchCount === 0);
+        if (q && matchCount > 0) det.open = true;
+        if (!q) det.open = false;
+      });
+
+      extBlock.classList.toggle('is-filtered-out', shownLinks === 0);
+      countEl.textContent = shownLinks ? `${shownCards} · +${shownLinks}` : `${shownCards}`;
+      emptyEl.classList.toggle('is-filtered-out', shownCards + shownLinks > 0);
+    }
+
+    tierBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        activeTier = b.dataset.tierFilter;
+        tierBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        applyFilter();
+      });
+    });
+
+    catBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        activeCat = b.dataset.cat;
+        catBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        applyFilter();
+      });
+    });
+
+    input.addEventListener('input', applyFilter);
+  })();
+  </script>
+</body>
+</html>
