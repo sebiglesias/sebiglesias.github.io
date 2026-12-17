@@ -45,11 +45,44 @@
             background: linear-gradient(90deg, #0a9396 0%, #22d3ee 70%, #7dd3fc 100%);
         }
     }
+
+    /* Subtle native CSS Scroll-Driven reveal for resume timeline items (0 JS) */
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+        @keyframes resume-item-reveal {
+            from {
+                opacity: 0.25;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .resume-item {
+            animation: resume-item-reveal auto ease-out backwards;
+            animation-timeline: view();
+            animation-range: entry 0% entry 65%;
+        }
+    }
 }
 
 html {
     scroll-behavior: smooth;
     overflow-x: clip;
+    scrollbar-gutter: stable;
+}
+
+/* Balanced headings & orphan-free body copy */
+h1, h2, h3, .project-title {
+    text-wrap: balance;
+}
+
+.description,
+.resume-item p,
+.project-description,
+.dir-lead {
+    text-wrap: pretty;
 }
 
 body {
@@ -58,29 +91,35 @@ body {
     overflow-x: clip;
 }
 
-/* Prevent horizontal overflow from desktop navbar on 992px–1279px screens */
+/* Keep desktop navbar cleanly on a single line across 992px–1279px */
 @media (min-width: 992px) and (max-width: 1279.98px) {
+    .navbar .container,
     .navbar .container.px-5 {
-        padding-left: 1rem;
-        padding-right: 1rem;
+        flex-wrap: nowrap;
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
     }
     .navbar .navbar-brand {
-        font-size: 1.05rem;
+        font-size: 1rem;
+        margin-right: 0.5rem;
     }
     .navbar-expand-lg .navbar-collapse {
         min-width: 0;
         flex: 1 1 auto;
     }
     .navbar-expand-lg .nav-link {
-        font-size: 0.85rem;
-        padding-left: 0.35rem;
-        padding-right: 0.35rem;
+        font-size: 0.82rem;
+        padding-left: 0.3rem;
+        padding-right: 0.3rem;
     }
     .navbar .me-lg-3 {
-        margin-right: 0.25rem;
+        margin-right: 0.12rem;
     }
     .navbar .me-4 {
-        margin-right: 0.5rem;
+        margin-right: 0.35rem;
+    }
+    .navbar .lang-switch {
+        padding-left: 0.3rem;
     }
 }
 

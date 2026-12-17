@@ -86,22 +86,28 @@
 	<link rel="alternate" type="text/plain" href="/ai.txt" title="AI/LLM structured metadata" />
 	<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly summary" />
 	<link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM-friendly full profile" />
-	<link rel="stylesheet" href="./css/bootstrap-replacement.css" media="print" onload="this.media='all'">
-	<link rel="stylesheet" href="./css/img.css" media="print" onload="this.media='all'">
-	<link rel="stylesheet" href="./css/buttons.css" media="print" onload="this.media='all'">
-	<link rel="stylesheet" href="./css/layout.css" media="print" onload="this.media='all'">
-	<link rel="stylesheet" href="./css/hobby.css" media="print" onload="this.media='all'">
-	<link rel="stylesheet" href="./css/theme.css" media="print" onload="this.media='all'">
-	<noscript>
-		<link rel="stylesheet" href="./css/bootstrap-replacement.css">
-		<link rel="stylesheet" href="./css/img.css">
-		<link rel="stylesheet" href="./css/buttons.css">
-		<link rel="stylesheet" href="./css/layout.css">
-		<link rel="stylesheet" href="./css/hobby.css">
-		<link rel="stylesheet" href="./css/theme.css">
-	<link rel="stylesheet" href="./css/projects.css">
+	<link rel="stylesheet" href="/css/bootstrap-replacement.css">
+	<link rel="stylesheet" href="/css/img.css">
+	<link rel="stylesheet" href="/css/buttons.css">
+	<link rel="stylesheet" href="/css/layout.css">
+	<link rel="stylesheet" href="/css/hobby.css">
+	<link rel="stylesheet" href="/css/theme.css">
+	<link rel="stylesheet" href="/css/projects.css">
 	<link rel="expect" href="#aboutme" blocking="render">
-	</noscript>
+	<script type="speculationrules">
+	{
+		"prerender": [{
+			"tag": "site-moderate-prerender",
+			"where": {
+				"and": [
+					{ "href_matches": "/*" },
+					{ "not": { "href_matches": "/assets/*" } }
+				]
+			},
+			"eagerness": "moderate"
+		}]
+	}
+	</script>
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<style>@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf) format('truetype')}@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf) format('truetype')}</style>
 	<script>!function(){var t=localStorage.getItem('theme-preference')||'system';document.documentElement.dataset.theme=t==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;}();</script>
@@ -667,9 +673,6 @@
 						</a>
 					</div>
 				</div>
-			</div>
-			<div class="col-lg-10">
-				<p class="hobby-footer-note">Showing top 6 by traffic. <a href="/projects/">Browse all 85 projects &amp; 166 microapps/calculators →</a></p>
 			</div>
 		</div>
 	</div>

@@ -28,6 +28,20 @@
 	<link rel="stylesheet" href="/css/theme.css">
 	<link rel="stylesheet" href="/css/projects.css">
 	<link rel="expect" href="#aboutme" blocking="render">
+	<script type="speculationrules">
+	{
+		"prerender": [{
+			"tag": "site-moderate-prerender",
+			"where": {
+				"and": [
+					{ "href_matches": "/*" },
+					{ "not": { "href_matches": "/assets/*" } }
+				]
+			},
+			"eagerness": "moderate"
+		}]
+	}
+	</script>
 	<script>!function(){var t=localStorage.getItem('theme-preference')||'system';document.documentElement.dataset.theme=t==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;}();</script>
 	<script data-goatcounter="https://xebox.goatcounter.com/count"
 			async src="//gc.zgo.at/count.js"></script>
@@ -591,9 +605,6 @@
 						</a>
 					</div>
 				</div>
-			</div>
-			<div class="col-lg-10">
-				<p class="hobby-footer-note">Mostrando los 6 con mayor tráfico. <a href="/es/projects/">Ver los 85 proyectos y 156 microapps/calculadoras →</a></p>
 			</div>
 		</div>
 	</div>

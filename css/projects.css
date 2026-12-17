@@ -53,9 +53,9 @@ html[data-theme="dark"] {
 .hobby-header-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 1rem 1.25rem;
   padding-top: 60px;
   padding-bottom: 24px;
 }
@@ -70,26 +70,35 @@ html[data-theme="dark"] {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.55rem 1.15rem;
-  border-radius: 999px;
+  padding: 0.55rem 1.25rem;
+  border-radius: 25px;
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none !important;
-  color: var(--hub-accent) !important;
-  background: var(--hub-pill-bg);
-  border: 1.5px solid var(--hub-border);
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  background: #005f73;
+  color: #ffffff !important;
+  border: 1px solid #005f73;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .view-all-btn:hover {
-  background: var(--hub-accent);
+  background: #0a9396;
+  border-color: #0a9396;
   color: #ffffff !important;
-  border-color: var(--hub-accent);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 95, 115, 0.28);
+}
+
+html[data-theme="dark"] .view-all-btn {
+  background: #005f73;
+  border-color: #0a9396;
+  color: #ffffff !important;
 }
 
 html[data-theme="dark"] .view-all-btn:hover {
-  color: #0b111a !important;
+  background: #0a9396;
+  border-color: #22d3ee;
+  color: #ffffff !important;
 }
 
 .hobby-footer-note {
@@ -312,6 +321,12 @@ html[data-theme="dark"] .dir-filter-btn[aria-pressed="true"] {
 
 .dir-cards-grid > * {
   min-width: 0;
+}
+
+/* Defer layout/paint for off-screen cards strictly below the initial fold */
+.dir-cards-grid > .project-card:nth-child(n + 7) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 430px;
 }
 
 .kind-badge {
