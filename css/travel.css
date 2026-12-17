@@ -1,3 +1,13 @@
+@view-transition {
+    navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    @view-transition {
+        navigation: none;
+    }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 body {

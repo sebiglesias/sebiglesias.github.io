@@ -236,6 +236,35 @@ html[data-theme="dark"] .tier-btn[aria-pressed="true"] {
   white-space: nowrap;
 }
 
+.random-app-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 9px;
+  border: 1.5px solid var(--hub-border);
+  background: var(--hub-pill-bg);
+  color: var(--hub-accent);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.random-app-btn:hover {
+  background: var(--hub-accent);
+  color: #ffffff;
+  border-color: var(--hub-accent);
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .random-app-btn:hover {
+  color: #0b111a;
+}
+
 .dir-filter-pills {
   display: flex;
   flex-wrap: wrap;
