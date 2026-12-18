@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark">
+    <title>Mapa de Viajes y Países Visitados — Sebastián Iglesias</title>
+    <meta name="description" content="Mapa interactivo de viajes y fotos: explorá los 19 países visitados por Sebastián Iglesias alrededor del mundo." />
+    <script>
+        if (window.location.pathname.endsWith('/index.html')) {
+            window.location.replace(window.location.pathname.replace(/\/index\.html$/, '/'));
+        }
+    </script>
+    <link rel="canonical" href="https://sebiglesias.com.ar/es/travel/" />
+    <link rel="alternate" hreflang="en" href="https://sebiglesias.com.ar/travel/" />
+    <link rel="alternate" hreflang="es" href="https://sebiglesias.com.ar/es/travel/" />
+    <link rel="alternate" hreflang="x-default" href="https://sebiglesias.com.ar/travel/" />
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mapa de Viajes y Países Visitados — Sebastián Iglesias">
+    <meta property="og:description" content="Mapa interactivo de viajes y fotos: explorá los 19 países visitados por Sebastián Iglesias alrededor del mundo.">
+    <meta property="og:url" content="https://sebiglesias.com.ar/es/travel/">
+    <meta property="og:image" content="https://sebiglesias.com.ar/img/og/travel.png">
+    <meta property="og:image:alt" content="Países visitados por Sebastián Iglesias — mapa interactivo de viajes y fotos">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mapa de Viajes y Países Visitados — Sebastián Iglesias">
+    <meta name="twitter:description" content="Mapa interactivo de viajes y fotos: explorá los 19 países visitados por Sebastián Iglesias alrededor del mundo.">
+    <meta name="twitter:image" content="https://sebiglesias.com.ar/img/og/travel.png">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf) format('truetype')}@font-face{font-family:Montserrat;font-style:normal;font-weight:500;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf) format('truetype')}@font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf) format('truetype')}@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf) format('truetype')}</style>
+    <link rel="stylesheet" href="/css/travel.css" />
+    <link rel="expect" href="#travel-header" blocking="render">
+    <script type="speculationrules">
+    {
+        "prerender": [{
+            "tag": "site-moderate-prerender",
+            "where": {
+                "and": [
+                    { "href_matches": "/*" },
+                    { "not": { "href_matches": "/assets/*" } }
+                ]
+            },
+            "eagerness": "moderate"
+        }]
+    }
+    </script>
+    <script>!function(){var t=localStorage.getItem('theme-preference')||'system';document.documentElement.dataset.theme=t==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;}();</script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BNDBQP0W7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-2BNDBQP0W7');
+    </script>
+</head>
+<body>
+
+<nav class="travel-nav">
+    <a class="nav-back" href="/es/">&#8592; Volver al inicio</a>
+    <a class="nav-back" href="/es/projects/" style="margin-left:auto; font-weight:500;">Proyectos</a>
+    <a class="nav-back" href="/es/now/" style="font-weight:500;">Ahora</a>
+    <a class="lang-switch" href="/travel/" lang="en" aria-label="Switch to English">EN</a>
+    <button id="theme-toggle" class="theme-toggle" onclick="window.__themeToggle()" title="Tema del sistema — clic para cambiar" aria-label="Tema actual: Sistema. Clic para cambiar.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M0 4s0-2 2-2h12s2 0 2 2v6s0 2-2 2h-4q.168.591.25 1.5H11a.5.5 0 0 1 0 1H5a.5.5 0 0 1 0-1h.75Q5.832 12.591 6 12H2s-2 0-2-2zm1.398-.855a.76.76 0 0 0-.254.302A1.46 1.46 0 0 0 1 4v6c0 .325.078.502.145.602.07.105.17.188.302.254a1.46 1.46 0 0 0 .538.143L2.5 11h11l.515-.001a1.46 1.46 0 0 0 .538-.143.76.76 0 0 0 .302-.254A1.46 1.46 0 0 0 15 10V4a1.46 1.46 0 0 0-.145-.602.76.76 0 0 0-.302-.254 1.46 1.46 0 0 0-.538-.143L13.5 3h-11l-.515.001a1.46 1.46 0 0 0-.538.143z"/></svg>
+    </button>
+</nav>
+
+<header class="page-header" id="travel-header">
+    <h1>Países que visité</h1>
+</header>
+
+<main class="page-content">
+
+    <div id="map"></div>
+
+    <section class="countries-section">
+        <h2 class="section-title">Todos los países</h2>
+        <div class="countries-grid">
+
+            <!-- Argentina -->
+            <article class="country-card" id="card-argentina">
+                <button type="button" class="country-header country-header--btn" data-country="argentina" aria-label="Ver fotos de Argentina">
+                    <span class="country-flag" aria-hidden="true">&#127462;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Argentina</span>
+                        <span class="country-region">Sudamérica</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="0" aria-label="Ver foto: Cerro Fitz Roy, El Chaltén">
+                            <img src="/img/travel/argentina/1.webp" width="1200" height="900" alt="Cerro Fitz Roy, El Chaltén — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Cerro Fitz Roy, El Chaltén</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="1" aria-label="Ver foto: Glaciar Perito Moreno, Patagonia">
+                            <img src="/img/travel/argentina/2.webp" width="1200" height="960" alt="Glaciar Perito Moreno, Patagonia — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Glaciar Perito Moreno, Patagonia</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="2" aria-label="Ver foto: Patagonia en otoño">
+                            <img src="/img/travel/argentina/3.webp" width="1200" height="675" alt="Patagonia en otoño — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Patagonia en otoño</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Belgium -->
+            <article class="country-card" id="card-belgium">
+                <button type="button" class="country-header country-header--btn" data-country="belgium" aria-label="Ver fotos de Bélgica">
+                    <span class="country-flag" aria-hidden="true">&#127463;&#127466;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Bélgica</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">2 fotos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item photo-item--wide">
+                        <button type="button" class="photo-trigger" data-country="belgium" data-index="0" aria-label="Ver foto: Grand-Place, Bruselas">
+                            <img src="/img/travel/belgium/1.webp" width="1200" height="373" alt="Grand-Place, Bruselas — Bélgica" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Grand-Place, Bruselas</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="belgium" data-index="1" aria-label="Ver foto: Canales de Gante">
+                            <img src="/img/travel/belgium/2.webp" width="1200" height="900" alt="Canales de Gante — Bélgica" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Canales de Gante</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Brazil -->
+            <article class="country-card" id="card-brazil">
+                <button type="button" class="country-header country-header--btn" data-country="brazil" aria-label="Ver fotos de Brasil">
+                    <span class="country-flag" aria-hidden="true">&#127463;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Brasil</span>
+                        <span class="country-region">Sudamérica</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="0" aria-label="Ver foto: Río de Janeiro y Pan de Azúcar">
+                            <img src="/img/travel/brazil/2.webp" width="836" height="627" alt="Río de Janeiro y Pan de Azúcar — Brasil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Río de Janeiro y Pan de Azúcar</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="1" aria-label="Ver foto: Cristo Redentor, Río de Janeiro">
+                            <img src="/img/travel/brazil/1.webp" width="627" height="836" alt="Cristo Redentor, Río de Janeiro — Brasil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Cristo Redentor, Río de Janeiro</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="2" aria-label="Ver foto: Arraial do Cabo">
+                            <img src="/img/travel/brazil/3.webp" width="1200" height="900" alt="Arraial do Cabo — Brasil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Arraial do Cabo</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Chile -->
+            <article class="country-card" id="card-chile">
+                <div class="country-header">
+                    <span class="country-flag" aria-hidden="true">&#127464;&#127473;</span>
+                    <div class="country-meta">
+                        <h3 class="country-name">Chile</h3>
+                        <span class="country-region">Sudamérica</span>
+                    </div>
+                </div>
+                <p class="country-empty">Fotos próximamente</p>
+            </article>
+
+            <!-- Czech Republic -->
+            <article class="country-card" id="card-czech-republic">
+                <button type="button" class="country-header country-header--btn" data-country="czech-republic" aria-label="Ver fotos de República Checa">
+                    <span class="country-flag" aria-hidden="true">&#127464;&#127487;</span>
+                    <span class="country-meta">
+                        <span class="country-name">República Checa</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">2 fotos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="czech-republic" data-index="0" aria-label="Ver foto: Muro de John Lennon, Praga">
+                            <img src="/img/travel/czech-republic/1.webp" width="900" height="1200" alt="Muro de John Lennon, Praga — República Checa" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Muro de John Lennon, Praga</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="czech-republic" data-index="1" aria-label="Ver foto: Parque Kampa, Praga">
+                            <img src="/img/travel/czech-republic/2.webp" width="1200" height="900" alt="Parque Kampa, Praga — República Checa" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Parque Kampa, Praga</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Dominican Republic -->
+            <article class="country-card" id="card-dominican-republic">
+                <button type="button" class="country-header country-header--btn" data-country="dominican-republic" aria-label="Ver fotos de República Dominicana">
+                    <span class="country-flag" aria-hidden="true">&#127465;&#127476;</span>
+                    <span class="country-meta">
+                        <span class="country-name">República Dominicana</span>
+                        <span class="country-region">Caribe</span>
+                    </span>
+                    <span class="photo-count">1 foto</span>
+                </button>
+                <div class="photo-grid count-1">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="dominican-republic" data-index="0" aria-label="Ver foto: Isla Saona, Caribe">
+                            <img src="/img/travel/dominican-republic/1.webp" width="900" height="1200" alt="Isla Saona, Caribe — República Dominicana" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Isla Saona, Caribe</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- France -->
+            <article class="country-card" id="card-france">
+                <button type="button" class="country-header country-header--btn" data-country="france" aria-label="Ver fotos de Francia">
+                    <span class="country-flag" aria-hidden="true">&#127467;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Francia</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="france" data-index="0" aria-label="Ver foto: Institut de France, París">
+                            <img src="/img/travel/france/2.webp" width="1200" height="900" alt="Institut de France, París — Francia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Institut de France, París</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="france" data-index="1" aria-label="Ver foto: Sacré-Cœur, París">
+                            <img src="/img/travel/france/1.webp" width="900" height="1200" alt="Sacré-Cœur, París — Francia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Sacré-Cœur, París</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="france" data-index="2" aria-label="Ver foto: Atardecer en la Costa Azul">
+                            <img src="/img/travel/france/3.webp" width="1200" height="900" alt="Atardecer en la Costa Azul — Francia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Atardecer en la Costa Azul</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Germany -->
+            <article class="country-card" id="card-germany">
+                <button type="button" class="country-header country-header--btn" data-country="germany" aria-label="Ver fotos de Alemania">
+                    <span class="country-flag" aria-hidden="true">&#127465;&#127466;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Alemania</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="0" aria-label="Ver foto: Deutsches Museum, Múnich">
+                            <img src="/img/travel/germany/2.webp" width="1200" height="900" alt="Deutsches Museum, Múnich — Alemania" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Deutsches Museum, Múnich</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="1" aria-label="Ver foto: Memorial del Muro de Berlín">
+                            <img src="/img/travel/germany/1.webp" width="900" height="1200" alt="Memorial del Muro de Berlín — Alemania" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Memorial del Muro de Berlín</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="2" aria-label="Ver foto: Pretzel y Weissbier, Múnich">
+                            <img src="/img/travel/germany/3.webp" width="900" height="1200" alt="Pretzel y Weissbier, Múnich — Alemania" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Pretzel y Weissbier, Múnich</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Hungary -->
+            <article class="country-card" id="card-hungary">
+                <button type="button" class="country-header country-header--btn" data-country="hungary" aria-label="Ver fotos de Hungría">
+                    <span class="country-flag" aria-hidden="true">&#127469;&#127482;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Hungría</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">2 fotos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="hungary" data-index="0" aria-label="Ver foto: Parlamento Húngaro, Budapest">
+                            <img src="/img/travel/hungary/1.webp" width="1200" height="900" alt="Parlamento Húngaro, Budapest — Hungría" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Parlamento Húngaro, Budapest</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="hungary" data-index="1" aria-label="Ver foto: Basílica de San Esteban, Budapest">
+                            <img src="/img/travel/hungary/2.webp" width="1200" height="583" alt="Basílica de San Esteban, Budapest — Hungría" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Basílica de San Esteban, Budapest</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Italy -->
+            <article class="country-card" id="card-italy">
+                <button type="button" class="country-header country-header--btn" data-country="italy" aria-label="Ver fotos de Italia">
+                    <span class="country-flag" aria-hidden="true">&#127470;&#127481;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Italia</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="0" aria-label="Ver foto: El Coliseo, Roma">
+                            <img src="/img/travel/italy/1.webp" width="1200" height="900" alt="El Coliseo, Roma — Italia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>El Coliseo, Roma</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="1" aria-label="Ver foto: Plaza de España, Roma">
+                            <img src="/img/travel/italy/2.webp" width="1200" height="900" alt="Plaza de España, Roma — Italia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Plaza de España, Roma</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="2" aria-label="Ver foto: Río Tíber, Roma">
+                            <img src="/img/travel/italy/3.webp" width="1200" height="900" alt="Río Tíber, Roma — Italia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Río Tíber, Roma</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Japan -->
+            <article class="country-card" id="card-japan">
+                <button type="button" class="country-header country-header--btn" data-country="japan" aria-label="Ver fotos de Japón">
+                    <span class="country-flag" aria-hidden="true">&#127471;&#127477;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Japón</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="0" aria-label="Ver foto: Jardín Kenroku-en nevado, Kanazawa">
+                            <img src="/img/travel/japan/1.webp" width="1200" height="900" alt="Jardín Kenroku-en nevado, Kanazawa — Japón" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Jardín Kenroku-en nevado, Kanazawa</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="1" aria-label="Ver foto: Ciervos en el Parque de Nara">
+                            <img src="/img/travel/japan/2.webp" width="900" height="1200" alt="Ciervos en el Parque de Nara — Japón" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Ciervos en el Parque de Nara</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="2" aria-label="Ver foto: Bosque de bambú Arashiyama, Kioto">
+                            <img src="/img/travel/japan/3.webp" width="1200" height="900" alt="Bosque de bambú Arashiyama, Kioto — Japón" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Bosque de bambú Arashiyama, Kioto</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Monaco -->
+            <article class="country-card" id="card-monaco">
+                <button type="button" class="country-header country-header--btn" data-country="monaco" aria-label="Ver fotos de Mónaco">
+                    <span class="country-flag" aria-hidden="true">&#127474;&#127464;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Mónaco</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">2 fotos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="monaco" data-index="0" aria-label="Ver foto: Playa Larvotto, Mónaco">
+                            <img src="/img/travel/monaco/1.webp" width="1200" height="900" alt="Playa Larvotto, Mónaco — Mónaco" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Playa Larvotto, Mónaco</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="monaco" data-index="1" aria-label="Ver foto: Montecarlo">
+                            <img src="/img/travel/monaco/2.webp" width="900" height="1200" alt="Montecarlo — Mónaco" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Montecarlo</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Netherlands -->
+            <article class="country-card" id="card-netherlands">
+                <button type="button" class="country-header country-header--btn" data-country="netherlands" aria-label="Ver fotos de Países Bajos">
+                    <span class="country-flag" aria-hidden="true">&#127475;&#127473;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Países Bajos</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="0" aria-label="Ver foto: Canal nevado, Ámsterdam">
+                            <img src="/img/travel/netherlands/1.webp" width="1200" height="900" alt="Canal nevado, Ámsterdam — Países Bajos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Canal nevado, Ámsterdam</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="1" aria-label="Ver foto: Calles de Ámsterdam">
+                            <img src="/img/travel/netherlands/2.webp" width="1200" height="900" alt="Calles de Ámsterdam — Países Bajos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Calles de Ámsterdam</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="2" aria-label="Ver foto: Puente con niebla, Ámsterdam">
+                            <img src="/img/travel/netherlands/3.webp" width="1200" height="900" alt="Puente con niebla, Ámsterdam — Países Bajos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Puente con niebla, Ámsterdam</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Singapore -->
+            <article class="country-card" id="card-singapore">
+                <button type="button" class="country-header country-header--btn" data-country="singapore" aria-label="Ver fotos de Singapur">
+                    <span class="country-flag" aria-hidden="true">&#127480;&#127468;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Singapur</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="0" aria-label="Ver foto: Show de luces en Marina Bay">
+                            <img src="/img/travel/singapore/3.webp" width="1200" height="675" alt="Show de luces en Marina Bay — Singapur" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Show de luces en Marina Bay</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="1" aria-label="Ver foto: Supertree Grove, Gardens by the Bay">
+                            <img src="/img/travel/singapore/1.webp" width="675" height="1200" alt="Supertree Grove, Gardens by the Bay — Singapur" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Supertree Grove, Gardens by the Bay</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="2" aria-label="Ver foto: Templo Sri Mariamman">
+                            <img src="/img/travel/singapore/2.webp" width="1200" height="900" alt="Templo Sri Mariamman — Singapur" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Templo Sri Mariamman</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Spain -->
+            <article class="country-card" id="card-spain">
+                <button type="button" class="country-header country-header--btn" data-country="spain" aria-label="Ver fotos de España">
+                    <span class="country-flag" aria-hidden="true">&#127466;&#127480;</span>
+                    <span class="country-meta">
+                        <span class="country-name">España</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">2 fotos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="spain" data-index="0" aria-label="Ver foto: Valle de Toledo">
+                            <img src="/img/travel/spain/1.webp" width="1200" height="900" alt="Valle de Toledo — España" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Valle de Toledo</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="spain" data-index="1" aria-label="Ver foto: Atardecer en Barcelona">
+                            <img src="/img/travel/spain/2.webp" width="1200" height="583" alt="Atardecer en Barcelona — España" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Atardecer en Barcelona</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Thailand -->
+            <article class="country-card" id="card-thailand">
+                <button type="button" class="country-header country-header--btn" data-country="thailand" aria-label="Ver fotos de Tailandia">
+                    <span class="country-flag" aria-hidden="true">&#127481;&#127469;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Tailandia</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="0" aria-label="Ver foto: Wat Pho, Bangkok">
+                            <img src="/img/travel/thailand/1.webp" width="900" height="1200" alt="Wat Pho, Bangkok — Tailandia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Wat Pho, Bangkok</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="1" aria-label="Ver foto: Mercado flotante, Tailandia">
+                            <img src="/img/travel/thailand/2.webp" width="900" height="1200" alt="Mercado flotante, Tailandia — Tailandia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Mercado flotante, Tailandia</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="2" aria-label="Ver foto: Atardecer en el mar de Andamán">
+                            <img src="/img/travel/thailand/3.webp" width="900" height="1200" alt="Atardecer en el mar de Andamán — Tailandia" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Atardecer en el mar de Andamán</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- United Kingdom -->
+            <article class="country-card" id="card-united-kingdom">
+                <button type="button" class="country-header country-header--btn" data-country="united-kingdom" aria-label="Ver fotos de Reino Unido">
+                    <span class="country-flag" aria-hidden="true">&#127468;&#127463;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Reino Unido</span>
+                        <span class="country-region">Europa</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="0" aria-label="Ver foto: Tower Bridge, Londres">
+                            <img src="/img/travel/united-kingdom/1.webp" width="1200" height="900" alt="Tower Bridge, Londres — Reino Unido" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Tower Bridge, Londres</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="1" aria-label="Ver foto: King&#x27;s College, Cambridge">
+                            <img src="/img/travel/united-kingdom/2.webp" width="1200" height="900" alt="King&#x27;s College, Cambridge — Reino Unido" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>King&#x27;s College, Cambridge</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="2" aria-label="Ver foto: Museo Británico, Londres">
+                            <img src="/img/travel/united-kingdom/3.webp" width="900" height="1200" alt="Museo Británico, Londres — Reino Unido" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Museo Británico, Londres</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- United States -->
+            <article class="country-card" id="card-united-states-of-america">
+                <button type="button" class="country-header country-header--btn" data-country="united-states-of-america" aria-label="Ver fotos de Estados Unidos">
+                    <span class="country-flag" aria-hidden="true">&#127482;&#127480;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Estados Unidos</span>
+                        <span class="country-region">Norteamérica</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="0" aria-label="Ver foto: Bahía Biscayne y skyline de Miami">
+                            <img src="/img/travel/united-states-of-america/2.webp" width="1200" height="900" alt="Bahía Biscayne y skyline de Miami — Estados Unidos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Bahía Biscayne y skyline de Miami</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="1" aria-label="Ver foto: Miami Beach">
+                            <img src="/img/travel/united-states-of-america/1.webp" width="900" height="1200" alt="Miami Beach — Estados Unidos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Miami Beach</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="2" aria-label="Ver foto: Magic Kingdom, Orlando">
+                            <img src="/img/travel/united-states-of-america/3.webp" width="900" height="1200" alt="Magic Kingdom, Orlando — Estados Unidos" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Magic Kingdom, Orlando</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Vietnam -->
+            <article class="country-card" id="card-vietnam">
+                <button type="button" class="country-header country-header--btn" data-country="vietnam" aria-label="Ver fotos de Vietnam">
+                    <span class="country-flag" aria-hidden="true">&#127483;&#127475;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Vietnam</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 fotos</span>
+                </button>
+                <div class="photo-grid count-3">
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="0" aria-label="Ver foto: Pagoda de Ninh Binh">
+                            <img src="/img/travel/vietnam/1.webp" width="900" height="1200" alt="Pagoda de Ninh Binh — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Pagoda de Ninh Binh</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="1" aria-label="Ver foto: Reflejos en el río Trang An">
+                            <img src="/img/travel/vietnam/2.webp" width="900" height="1200" alt="Reflejos en el río Trang An — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Reflejos en el río Trang An</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="2" aria-label="Ver foto: Bahía de Ha Long">
+                            <img src="/img/travel/vietnam/3.webp" width="900" height="1200" alt="Bahía de Ha Long — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Bahía de Ha Long</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<dialog id="travel-lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+        <div class="lightbox-bar">
+            <h2 class="lightbox-heading" id="lightbox-title">
+                <span id="lightbox-country"></span>
+                <span class="lightbox-counter" id="lightbox-counter"></span>
+            </h2>
+            <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor de fotos">&times;</button>
+        </div>
+        <div class="lightbox-stage">
+            <img id="lightbox-img" src="" alt="" decoding="async">
+        </div>
+        <div class="lightbox-thumbs" id="lightbox-thumbs" hidden></div>
+        <div class="lightbox-footer">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+            <div class="lightbox-controls">
+                <button type="button" class="lightbox-nav-btn" id="lightbox-prev" aria-label="Foto anterior">&#8592; Anterior</button>
+                <button type="button" class="lightbox-nav-btn" id="lightbox-next" aria-label="Siguiente foto">Siguiente &#8594;</button>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/js/theme.js"></script>
+<script>
+    // ── Native <dialog> lightbox ─────────────────────────────────────────────
+    const travelLightbox = (function initTravelLightbox() {
+        const dialog = document.getElementById('travel-lightbox');
+        if (!dialog) return { open: () => false, count: () => 0 };
+
+        const imgEl = document.getElementById('lightbox-img');
+        const countryEl = document.getElementById('lightbox-country');
+        const counterEl = document.getElementById('lightbox-counter');
+        const captionEl = document.getElementById('lightbox-caption');
+        const thumbsEl = document.getElementById('lightbox-thumbs');
+        const closeBtn = document.getElementById('lightbox-close');
+        const prevBtn = document.getElementById('lightbox-prev');
+        const nextBtn = document.getElementById('lightbox-next');
+
+        // Build per-country photo list directly from the rendered DOM
+        const galleries = new Map();
+        document.querySelectorAll('.country-card').forEach(card => {
+            const slug = card.id.replace(/^card-/, '');
+            const flag = card.querySelector('.country-flag')?.textContent?.trim() || '';
+            const name = card.querySelector('.country-name')?.textContent?.trim() || '';
+            const items = [];
+            card.querySelectorAll('.photo-item').forEach(fig => {
+                const img = fig.querySelector('img');
+                const cap = fig.querySelector('figcaption')?.textContent?.trim() || '';
+                if (img) {
+                    items.push({
+                        src: img.getAttribute('src'),
+                        alt: img.getAttribute('alt') || cap,
+                        caption: cap,
+                        label: flag ? `${flag} ${name}` : name
+                    });
+                }
+            });
+            if (items.length) galleries.set(slug, items);
+        });
+
+        let currentList = [];
+        let currentIndex = 0;
+
+        function renderThumbs() {
+            thumbsEl.innerHTML = '';
+            if (currentList.length <= 1) {
+                thumbsEl.hidden = true;
+                return;
+            }
+            thumbsEl.hidden = false;
+            currentList.forEach((item, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'lightbox-thumb';
+                btn.setAttribute('aria-label', `Mostrar foto ${idx + 1}: ${item.caption}`);
+                if (idx === currentIndex) btn.setAttribute('aria-current', 'true');
+                const thumbImg = document.createElement('img');
+                thumbImg.src = item.src;
+                thumbImg.alt = '';
+                thumbImg.decoding = 'async';
+                btn.appendChild(thumbImg);
+                btn.addEventListener('click', () => {
+                    currentIndex = idx;
+                    renderSlide();
+                });
+                thumbsEl.appendChild(btn);
+            });
+        }
+
+        function renderSlide() {
+            const item = currentList[currentIndex];
+            if (!item) return;
+            imgEl.src = item.src;
+            imgEl.alt = item.alt;
+            countryEl.textContent = item.label;
+            counterEl.textContent = currentList.length > 1 ? `${currentIndex + 1} / ${currentList.length}` : '';
+            captionEl.textContent = item.caption;
+            prevBtn.disabled = currentList.length <= 1;
+            nextBtn.disabled = currentList.length <= 1;
+            thumbsEl.querySelectorAll('.lightbox-thumb').forEach((btn, idx) => {
+                if (idx === currentIndex) btn.setAttribute('aria-current', 'true');
+                else btn.removeAttribute('aria-current');
+            });
+        }
+
+        function step(delta) {
+            if (currentList.length <= 1) return;
+            currentIndex = (currentIndex + delta + currentList.length) % currentList.length;
+            renderSlide();
+        }
+
+        function openCountry(slug, index = 0) {
+            const list = galleries.get(slug);
+            if (!list || !list.length) return false;
+            currentList = list;
+            currentIndex = Math.max(0, Math.min(index, list.length - 1));
+            renderThumbs();
+            renderSlide();
+            if (!dialog.open) dialog.showModal();
+            return true;
+        }
+
+        // Runtime probe for discrete display transitions (Firefox 129+ parses allow-discrete without transitioning display)
+        let supportsDisplayTransition;
+        function canTransitionDisplay() {
+            if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+            if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) {
+                return false;
+            }
+            const probe = document.createElement('div');
+            probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+            document.body.appendChild(probe);
+            getComputedStyle(probe).display;
+            probe.style.display = 'none';
+            supportsDisplayTransition = getComputedStyle(probe).display === 'block';
+            probe.remove();
+            return supportsDisplayTransition;
+        }
+
+        function supportsTopLayerExit() {
+            return window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay();
+        }
+
+        async function closeTopLayer(element) {
+            if (!element.open || element.hasAttribute('data-closing')) return;
+            if (!supportsTopLayerExit()) {
+                element.setAttribute('data-closing', '');
+                const animations = element.getAnimations({ subtree: true });
+                if (animations.length > 0) {
+                    await Promise.race([
+                        Promise.allSettled(animations.map(a => a.finished)),
+                        new Promise(r => setTimeout(r, 2000)),
+                    ]);
+                }
+                if (!element.hasAttribute('data-closing')) return;
+                element.removeAttribute('data-closing');
+            }
+            element.close();
+        }
+
+        document.addEventListener('click', event => {
+            const photoTrigger = event.target.closest('.photo-trigger');
+            if (photoTrigger) {
+                openCountry(photoTrigger.dataset.country, Number(photoTrigger.dataset.index) || 0);
+                return;
+            }
+            const headerTrigger = event.target.closest('.country-header--btn');
+            if (headerTrigger) {
+                openCountry(headerTrigger.dataset.country, 0);
+            }
+        });
+
+        closeBtn.addEventListener('click', () => closeTopLayer(dialog));
+        prevBtn.addEventListener('click', () => step(-1));
+        nextBtn.addEventListener('click', () => step(1));
+
+        dialog.addEventListener('keydown', event => {
+            if (event.key === 'ArrowLeft') {
+                event.preventDefault();
+                step(-1);
+            } else if (event.key === 'ArrowRight') {
+                event.preventDefault();
+                step(1);
+            }
+        });
+
+        // Route native close requests (Esc, closedby light dismiss) through exit animation fallback when needed
+        dialog.addEventListener('cancel', event => {
+            if (!supportsTopLayerExit()) {
+                event.preventDefault();
+                closeTopLayer(dialog);
+            }
+        });
+
+        // Fallback for browsers without <dialog closedby="any"> support (e.g. Safari)
+        if (!('closedBy' in HTMLDialogElement.prototype)) {
+            dialog.addEventListener('click', event => {
+                if (event.target !== dialog) return;
+                const rect = dialog.getBoundingClientRect();
+                const isDialogContent = (
+                    rect.top <= event.clientY &&
+                    event.clientY <= rect.top + rect.height &&
+                    rect.left <= event.clientX &&
+                    event.clientX <= rect.left + rect.width
+                );
+                if (isDialogContent) return;
+                closeTopLayer(dialog);
+            });
+        }
+
+        return {
+            open: openCountry,
+            count: slug => galleries.get(slug)?.length || 0,
+        };
+    })();
+
+    // ── Interactive Leaflet travel map ───────────────────────────────────────
+    const map = L.map('map').setView([20, 0], 2);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    const visited = {
+        "argentina":                { title: "Argentina" },
+        "belgium":                  { title: "Bélgica" },
+        "brazil":                   { title: "Brasil" },
+        "chile":                    { title: "Chile" },
+        "czech republic":           { title: "República Checa" },
+        "dominican republic":       { title: "República Dominicana" },
+        "france":                   { title: "Francia" },
+        "germany":                  { title: "Alemania" },
+        "hungary":                  { title: "Hungría" },
+        "italy":                    { title: "Italia" },
+        "japan":                    { title: "Japón" },
+        "monaco":                   { title: "Mónaco" },
+        "netherlands":              { title: "Países Bajos" },
+        "singapore":                { title: "Singapur" },
+        "spain":                    { title: "España" },
+        "thailand":                 { title: "Tailandia" },
+        "united kingdom":           { title: "Reino Unido" },
+        "united states of america": { title: "Estados Unidos" },
+        "vietnam":                  { title: "Vietnam" },
+    };
+
+    const nameAliases = {
+        "czechia":   "czech republic",
+        "viet nam":  "vietnam",
+    };
+
+    function normalizeName(n) {
+        const lower = n.trim().toLowerCase();
+        return nameAliases[lower] || lower;
+    }
+
+    function scrollToCard(key) {
+        const cardId = 'card-' + key.replace(/ /g, '-');
+        const card = document.getElementById(cardId);
+        if (!card) return;
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('highlight');
+        setTimeout(() => card.classList.remove('highlight'), 2000);
+    }
+
+    function tooltipLabel(name, slug) {
+        const n = travelLightbox.count(slug);
+        if (!n) return name;
+        return `${name} · ${n} ${n === 1 ? 'foto' : 'fotos'}`;
+    }
+
+    fetch("https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json")
+        .then(res => res.json())
+        .then(world => {
+            L.geoJSON(world, {
+                style: feature => {
+                    const nm = normalizeName(feature.properties.name);
+                    return visited[nm]
+                        ? { color: "#005f73", weight: 1.5, fillColor: "#005f73", fillOpacity: 0.65 }
+                        : { color: "#ccc",    weight: 0.5, fillColor: "#e9ecef", fillOpacity: 0.5 };
+                },
+                onEachFeature: (feature, layer) => {
+                    const nm = normalizeName(feature.properties.name);
+                    if (visited[nm]) {
+                        const slug = nm.replace(/ /g, '-');
+                        layer.on('click', () => {
+                            if (!travelLightbox.open(slug, 0)) {
+                                scrollToCard(nm);
+                            }
+                        });
+                        layer.on('mouseover', () => layer.setStyle({ fillOpacity: 0.85, weight: 2 }));
+                        layer.on('mouseout', () => layer.setStyle({ fillOpacity: 0.65, weight: 1.5 }));
+                        layer.bindTooltip(tooltipLabel(visited[nm].title, slug), { sticky: true });
+                    } else {
+                        layer.bindTooltip(feature.properties.name, { sticky: true });
+                    }
+                }
+            }).addTo(map);
+        });
+
+    // Clickable markers for microstates too small to appear clearly in world.geo.json
+    [
+        { slug: "monaco",    title: "Mónaco",    coords: [43.7384, 7.4246] },
+        { slug: "singapore", title: "Singapur", coords: [1.3521, 103.8198] },
+    ].forEach(({ slug, title, coords }) => {
+        const pin = L.circleMarker(coords, {
+            radius: 6,
+            color: "#ffffff",
+            weight: 1.5,
+            fillColor: "#005f73",
+            fillOpacity: 0.9,
+        }).addTo(map);
+        pin.bindTooltip(tooltipLabel(title, slug), { sticky: true });
+        pin.on('click', () => travelLightbox.open(slug, 0));
+    });
+</script>
+</body>
+</html>
