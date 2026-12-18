@@ -10,6 +10,10 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     margin: 0;
     font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -28,7 +32,7 @@ body {
     border-bottom: 1px solid #e9ecef;
     position: sticky;
     top: 0;
-    z-index: 999;
+    z-index: 1100;
 }
 
 .nav-back {
@@ -69,7 +73,7 @@ body {
     padding: 0.35rem 0.55rem;
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: 6px;
-    margin-right: 0.5rem;
+    margin-right: 0.25rem;
     transition: background 0.15s ease;
 }
 .travel-nav .lang-switch:hover { background: rgba(0, 0, 0, 0.06); }
@@ -90,27 +94,33 @@ html[data-theme="dark"] .travel-nav .lang-switch:hover { background: rgba(255, 2
     font-size: 2rem;
     font-weight: 700;
     color: #005f73;
+    text-wrap: balance;
 }
 
 .header-subtitle {
     margin: 0;
     font-size: 1rem;
-    color: #6c757d;
+    color: #5c6773;
     font-weight: 500;
+    text-wrap: pretty;
 }
 
 /* ── Main content ───────────────────────────────────────────────────────── */
 .page-content {
-    max-width: 1000px;
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 0 1.25rem 3rem;
+    padding: 0 1.25rem 3.5rem;
 }
 
 /* ── Map ────────────────────────────────────────────────────────────────── */
 #map {
-    height: 55vh;
+    position: relative;
+    z-index: 1;
+    isolation: isolate;
+    height: 52vh;
     min-height: 300px;
-    border-radius: 10px;
+    max-height: 520px;
+    border-radius: 12px;
     border: 1px solid #dee2e6;
     overflow: hidden;
     margin-bottom: 2.5rem;
@@ -128,23 +138,30 @@ html[data-theme="dark"] .travel-nav .lang-switch:hover { background: rgba(255, 2
 
 .countries-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
 }
 
 /* ── Country card ───────────────────────────────────────────────────────── */
 .country-card {
     background: #fff;
     border: 1px solid #e9ecef;
-    border-radius: 10px;
-    padding: 1.25rem 1rem;
-    text-align: center;
+    border-radius: 12px;
+    padding: 1.1rem;
+    display: flex;
+    flex-direction: column;
     transition: box-shadow 0.2s ease, transform 0.2s ease;
     cursor: default;
 }
 
+.country-card:nth-child(n + 7) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto none auto 380px;
+}
+
 .country-card:hover {
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
     transform: translateY(-2px);
 }
 
@@ -160,16 +177,62 @@ html[data-theme="dark"] .travel-nav .lang-switch:hover { background: rgba(255, 2
     100% { box-shadow: none; }
 }
 
+.country-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: left;
+}
+
+.country-header--btn {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    padding: 0.35rem 0.45rem;
+    margin: -0.35rem -0.45rem;
+    width: calc(100% + 0.9rem);
+    border-radius: 8px;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.country-header--btn:hover {
+    background: rgba(0, 95, 115, 0.06);
+}
+
+.country-header--btn:focus-visible {
+    outline: 2px solid #005f73;
+    outline-offset: 2px;
+}
+
+html[data-theme="dark"] .country-header--btn:hover {
+    background: rgba(34, 211, 238, 0.08);
+}
+
+html[data-theme="dark"] .country-header--btn:focus-visible {
+    outline-color: #22d3ee;
+}
+
 .country-flag {
     display: block;
-    font-size: 2.5rem;
+    font-size: 2rem;
     line-height: 1;
-    margin-bottom: 0.6rem;
+    flex-shrink: 0;
+}
+
+.country-meta {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .country-name {
-    margin: 0 0 0.3rem;
-    font-size: 0.875rem;
+    margin: 0 0 0.15rem;
+    font-size: 1rem;
     font-weight: 700;
     color: #212529;
     line-height: 1.25;
@@ -179,43 +242,365 @@ html[data-theme="dark"] .travel-nav .lang-switch:hover { background: rgba(255, 2
     display: inline-block;
     font-size: 0.68rem;
     font-weight: 600;
-    color: #6c757d;
+    color: #5c6773;
     text-transform: uppercase;
     letter-spacing: 0.05em;
 }
 
-/* ── Photo grid (uncomment in HTML to activate) ─────────────────────────── */
+.photo-count {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #005f73;
+    background: rgba(0, 95, 115, 0.09);
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.country-empty {
+    margin: 0.9rem 0 0;
+    padding: 1.25rem 0.75rem;
+    border-top: 1px solid #e9ecef;
+    border-radius: 0 0 8px 8px;
+    font-size: 0.8rem;
+    color: #6c757d;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── Photo grid ─────────────────────────────────────────────────────────── */
 .photo-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
     margin-top: 0.9rem;
     padding-top: 0.9rem;
     border-top: 1px solid #e9ecef;
     text-align: left;
 }
 
-.photo-grid.single { grid-template-columns: 1fr; }
+.photo-grid.count-1 {
+    grid-template-columns: 1fr;
+}
+
+.photo-grid.count-2:has(.photo-item--wide) {
+    grid-template-columns: 1fr;
+}
+
+.photo-grid.count-3 .photo-item:first-child {
+    grid-column: 1 / -1;
+}
 
 .photo-item {
     margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-trigger {
+    appearance: none;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: #eef1f4;
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: zoom-in;
+    line-height: 0;
+}
+
+.photo-trigger:focus-visible {
+    outline: 2px solid #005f73;
+    outline-offset: 2px;
 }
 
 .photo-item img {
     width: 100%;
-    height: 110px;
+    height: 125px;
     object-fit: cover;
+    display: block;
+    transition: transform 0.28s ease;
+}
+
+.photo-grid.count-1 .photo-item img {
+    height: 220px;
+}
+
+.photo-grid.count-2 .photo-item img {
+    height: 165px;
+}
+
+.photo-grid.count-2 .photo-item--wide img {
+    height: 115px;
+}
+
+.photo-grid.count-3 .photo-item:first-child img {
+    height: 175px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .photo-trigger:hover img,
+    .photo-trigger:focus-visible img {
+        transform: scale(1.04);
+    }
+}
+
+.photo-item figcaption {
+    font-size: 0.72rem;
+    color: #5c6773;
+    margin-top: 0.35rem;
+    line-height: 1.3;
+    text-wrap: pretty;
+}
+
+/* ── Lightbox modal (<dialog>) ──────────────────────────────────────────── */
+dialog.lightbox {
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    background: #11161d;
+    color: #f0f6fc;
+    width: min(92vw, 960px);
+    max-width: 960px;
+    max-height: 92vh;
+    overflow: auto;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    transition-property: opacity, transform, display, overlay;
+    transition-duration: 0.24s;
+    transition-timing-function: ease-out;
+    transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    dialog.lightbox {
+        transform: scale(0.95);
+    }
+}
+
+dialog.lightbox:modal {
+    overscroll-behavior: contain;
+}
+
+dialog.lightbox::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
+    background-color: rgb(0 0 0 / 0);
+    backdrop-filter: blur(0px);
+    transition-property: background-color, backdrop-filter, display, overlay;
+    transition-duration: 0.24s;
+    transition-timing-function: ease-out;
+    transition-behavior: allow-discrete;
+}
+
+dialog.lightbox[open]:where(:not([data-closing])) {
+    opacity: 1;
+
+    @starting-style {
+        opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        transform: scale(1);
+
+        @starting-style {
+            transform: scale(0.95);
+        }
+    }
+
+    &::backdrop {
+        background-color: rgb(6 12 18 / 0.85);
+        backdrop-filter: blur(4px);
+
+        @starting-style {
+            background-color: rgb(0 0 0 / 0);
+            backdrop-filter: blur(0px);
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    dialog.lightbox,
+    dialog.lightbox::backdrop {
+        transition-duration: 0.1s;
+    }
+}
+
+.lightbox-shell {
+    display: flex;
+    flex-direction: column;
+}
+
+.lightbox-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid rgba(240, 246, 252, 0.1);
+}
+
+.lightbox-heading {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #f0f6fc;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.lightbox-counter {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #8b949e;
+}
+
+.lightbox-close {
+    appearance: none;
+    border: 1px solid rgba(240, 246, 252, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    color: #f0f6fc;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease;
+}
+
+.lightbox-close:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.lightbox-close:focus-visible,
+.lightbox-nav-btn:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 2px;
+}
+
+.lightbox-stage {
+    background: #090d12;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    min-height: 240px;
+}
+
+.lightbox-stage img {
+    max-width: 100%;
+    max-height: 64vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     border-radius: 6px;
     display: block;
 }
 
-.photo-grid.single .photo-item img { height: 160px; }
+.lightbox-thumbs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    background: #0d1218;
+    border-top: 1px solid rgba(240, 246, 252, 0.08);
+    overflow-x: auto;
+}
 
-.photo-item figcaption {
-    font-size: 0.68rem;
-    color: #6c757d;
-    margin-top: 0.3rem;
-    line-height: 1.3;
+.lightbox-thumbs[hidden] {
+    display: none;
+}
+
+.lightbox-thumb {
+    appearance: none;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+    flex-shrink: 0;
+    opacity: 0.55;
+    transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.lightbox-thumb img {
+    width: 64px;
+    height: 44px;
+    object-fit: cover;
+    display: block;
+}
+
+.lightbox-thumb:hover,
+.lightbox-thumb[aria-current="true"] {
+    opacity: 1;
+}
+
+.lightbox-thumb[aria-current="true"] {
+    border-color: #22d3ee;
+}
+
+.lightbox-thumb:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 2px;
+}
+
+.lightbox-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 1rem;
+    border-top: 1px solid rgba(240, 246, 252, 0.1);
+    flex-wrap: wrap;
+}
+
+.lightbox-caption {
+    margin: 0;
+    font-size: 0.88rem;
+    color: #d0d7de;
+    flex: 1;
+    min-width: 180px;
+}
+
+.lightbox-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.lightbox-nav-btn {
+    appearance: none;
+    border: 1px solid rgba(240, 246, 252, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    color: #f0f6fc;
+    padding: 0.42rem 0.8rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.lightbox-nav-btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.lightbox-nav-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
 }
 
 /* ── Dark mode ──────────────────────────────────────────────────────────── */
@@ -260,7 +645,7 @@ html[data-theme="dark"] .country-card {
 }
 
 html[data-theme="dark"] .country-card:hover {
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
 }
 
 html[data-theme="dark"] .country-card.highlight {
@@ -275,8 +660,26 @@ html[data-theme="dark"] .country-region {
     color: #8b949e;
 }
 
+html[data-theme="dark"] .photo-count {
+    color: #22d3ee;
+    background: rgba(34, 211, 238, 0.12);
+}
+
+html[data-theme="dark"] .country-empty {
+    border-top-color: rgba(240, 246, 252, 0.1);
+    color: #8b949e;
+}
+
 html[data-theme="dark"] .photo-grid {
     border-top-color: rgba(240, 246, 252, 0.1);
+}
+
+html[data-theme="dark"] .photo-trigger {
+    background: #0d1117;
+}
+
+html[data-theme="dark"] .photo-trigger:focus-visible {
+    outline-color: #22d3ee;
 }
 
 html[data-theme="dark"] .photo-item figcaption {
@@ -290,4 +693,22 @@ html[data-theme="dark"] .theme-toggle {
 
 html[data-theme="dark"] .theme-toggle:hover {
     background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Mobile tweaks ──────────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .countries-grid {
+        grid-template-columns: 1fr;
+    }
+    .travel-nav {
+        gap: 0.5rem;
+        padding: 0.65rem 0.85rem;
+        flex-wrap: wrap;
+    }
+    .nav-back {
+        font-size: 0.82rem;
+    }
+    .lightbox-stage img {
+        max-height: 62vh;
+    }
 }

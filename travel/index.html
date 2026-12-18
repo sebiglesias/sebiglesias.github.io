@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="color-scheme" content="light dark">
     <title>Travel Map &amp; Countries Visited — Sebastian Iglesias</title>
-    <meta name="description" content="Interactive travel map and memories: explore the countries and cities visited by Sebastian Iglesias worldwide with travel statistics and photo highlights." />
+    <meta name="description" content="Interactive travel map and photo memories: explore the 19 countries visited by Sebastian Iglesias worldwide with photo highlights." />
     <script>
         if (window.location.pathname.endsWith('/index.html')) {
             window.location.replace(window.location.pathname.replace(/\/index\.html$/, '/'));
@@ -14,12 +14,12 @@
     <link rel="canonical" href="https://sebiglesias.com.ar/travel/" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Travel Map &amp; Countries Visited — Sebastian Iglesias">
-    <meta property="og:description" content="Interactive travel map and memories: explore the countries and cities visited by Sebastian Iglesias worldwide with travel statistics and photo highlights.">
+    <meta property="og:description" content="Interactive travel map and photo memories: explore the 19 countries visited by Sebastian Iglesias worldwide with photo highlights.">
     <meta property="og:url" content="https://sebiglesias.com.ar/travel/">
     <meta property="og:image" content="https://sebiglesias.com.ar/img/me.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Travel Map &amp; Countries Visited — Sebastian Iglesias">
-    <meta name="twitter:description" content="Interactive travel map and memories: explore the countries and cities visited by Sebastian Iglesias worldwide with travel statistics and photo highlights.">
+    <meta name="twitter:description" content="Interactive travel map and photo memories: explore the 19 countries visited by Sebastian Iglesias worldwide with photo highlights.">
     <meta name="twitter:image" content="https://sebiglesias.com.ar/img/me.webp">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,6 @@
 
 <header class="page-header" id="travel-header">
     <h1>Countries I've Visited</h1>
-    <p class="header-subtitle">19 countries &middot; 4 continents</p>
 </header>
 
 <main class="page-content">
@@ -78,318 +77,548 @@
 
             <!-- Argentina -->
             <article class="country-card" id="card-argentina">
-                <span class="country-flag">&#127462;&#127479;</span>
-                <h3 class="country-name">Argentina</h3>
-                <span class="country-region">South America</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/argentina/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="argentina" aria-label="View photos from Argentina">
+                    <span class="country-flag" aria-hidden="true">&#127462;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Argentina</span>
+                        <span class="country-region">South America</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/argentina/1.jpg" alt="Argentina" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="0" aria-label="View photo: Mount Fitz Roy, El Chaltén">
+                            <img src="../img/travel/argentina/1.webp" width="1200" height="900" alt="Mount Fitz Roy, El Chaltén — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Mount Fitz Roy, El Chaltén</figcaption>
                     </figure>
                     <figure class="photo-item">
-                        <img src="../img/travel/argentina/2.jpg" alt="Argentina" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="1" aria-label="View photo: Perito Moreno Glacier, Patagonia">
+                            <img src="../img/travel/argentina/2.webp" width="1200" height="960" alt="Perito Moreno Glacier, Patagonia — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Perito Moreno Glacier, Patagonia</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="argentina" data-index="2" aria-label="View photo: Patagonia in Autumn">
+                            <img src="../img/travel/argentina/3.webp" width="1200" height="675" alt="Patagonia in Autumn — Argentina" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Patagonia in Autumn</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Belgium -->
             <article class="country-card" id="card-belgium">
-                <span class="country-flag">&#127463;&#127466;</span>
-                <h3 class="country-name">Belgium</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/belgium/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="belgium" aria-label="View photos from Belgium">
+                    <span class="country-flag" aria-hidden="true">&#127463;&#127466;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Belgium</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">2 photos</span>
+                </button>
+                <div class="photo-grid count-2">
+                    <figure class="photo-item photo-item--wide">
+                        <button type="button" class="photo-trigger" data-country="belgium" data-index="0" aria-label="View photo: Grand-Place, Brussels">
+                            <img src="../img/travel/belgium/1.webp" width="1200" height="373" alt="Grand-Place, Brussels — Belgium" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Grand-Place, Brussels</figcaption>
+                    </figure>
                     <figure class="photo-item">
-                        <img src="../img/travel/belgium/1.jpg" alt="Belgium" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="belgium" data-index="1" aria-label="View photo: Ghent Canals">
+                            <img src="../img/travel/belgium/2.webp" width="1200" height="900" alt="Ghent Canals — Belgium" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Ghent Canals</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Brazil -->
             <article class="country-card" id="card-brazil">
-                <span class="country-flag">&#127463;&#127479;</span>
-                <h3 class="country-name">Brazil</h3>
-                <span class="country-region">South America</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/brazil/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="brazil" aria-label="View photos from Brazil">
+                    <span class="country-flag" aria-hidden="true">&#127463;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Brazil</span>
+                        <span class="country-region">South America</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/brazil/1.jpg" alt="Brazil" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="0" aria-label="View photo: Rio de Janeiro &amp; Sugarloaf">
+                            <img src="../img/travel/brazil/2.webp" width="836" height="627" alt="Rio de Janeiro &amp; Sugarloaf — Brazil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Rio de Janeiro &amp; Sugarloaf</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="1" aria-label="View photo: Christ the Redeemer, Rio de Janeiro">
+                            <img src="../img/travel/brazil/1.webp" width="627" height="836" alt="Christ the Redeemer, Rio de Janeiro — Brazil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Christ the Redeemer, Rio de Janeiro</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="brazil" data-index="2" aria-label="View photo: Arraial do Cabo">
+                            <img src="../img/travel/brazil/3.webp" width="1200" height="900" alt="Arraial do Cabo — Brazil" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Arraial do Cabo</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Chile -->
             <article class="country-card" id="card-chile">
-                <span class="country-flag">&#127464;&#127473;</span>
-                <h3 class="country-name">Chile</h3>
-                <span class="country-region">South America</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/chile/1.jpg, 2.jpg, …
-                <div class="photo-grid">
-                    <figure class="photo-item">
-                        <img src="../img/travel/chile/1.jpg" alt="Chile" loading="lazy">
-                        <figcaption>Caption here</figcaption>
-                    </figure>
+                <div class="country-header">
+                    <span class="country-flag" aria-hidden="true">&#127464;&#127473;</span>
+                    <div class="country-meta">
+                        <h3 class="country-name">Chile</h3>
+                        <span class="country-region">South America</span>
+                    </div>
                 </div>
-                -->
+                <p class="country-empty">Photos coming soon</p>
             </article>
 
             <!-- Czech Republic -->
             <article class="country-card" id="card-czech-republic">
-                <span class="country-flag">&#127464;&#127487;</span>
-                <h3 class="country-name">Czech Republic</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/czech-republic/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="czech-republic" aria-label="View photos from Czech Republic">
+                    <span class="country-flag" aria-hidden="true">&#127464;&#127487;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Czech Republic</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">2 photos</span>
+                </button>
+                <div class="photo-grid count-2">
                     <figure class="photo-item">
-                        <img src="../img/travel/czech-republic/1.jpg" alt="Czech Republic" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="czech-republic" data-index="0" aria-label="View photo: John Lennon Wall, Prague">
+                            <img src="../img/travel/czech-republic/1.webp" width="900" height="1200" alt="John Lennon Wall, Prague — Czech Republic" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>John Lennon Wall, Prague</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="czech-republic" data-index="1" aria-label="View photo: Kampa Park, Prague">
+                            <img src="../img/travel/czech-republic/2.webp" width="1200" height="900" alt="Kampa Park, Prague — Czech Republic" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Kampa Park, Prague</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Dominican Republic -->
             <article class="country-card" id="card-dominican-republic">
-                <span class="country-flag">&#127465;&#127476;</span>
-                <h3 class="country-name">Dominican Republic</h3>
-                <span class="country-region">Caribbean</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/dominican-republic/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="dominican-republic" aria-label="View photos from Dominican Republic">
+                    <span class="country-flag" aria-hidden="true">&#127465;&#127476;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Dominican Republic</span>
+                        <span class="country-region">Caribbean</span>
+                    </span>
+                    <span class="photo-count">1 photo</span>
+                </button>
+                <div class="photo-grid count-1">
                     <figure class="photo-item">
-                        <img src="../img/travel/dominican-republic/1.jpg" alt="Dominican Republic" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="dominican-republic" data-index="0" aria-label="View photo: Isla Saona, Caribbean">
+                            <img src="../img/travel/dominican-republic/1.webp" width="900" height="1200" alt="Isla Saona, Caribbean — Dominican Republic" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Isla Saona, Caribbean</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- France -->
             <article class="country-card" id="card-france">
-                <span class="country-flag">&#127467;&#127479;</span>
-                <h3 class="country-name">France</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/france/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="france" aria-label="View photos from France">
+                    <span class="country-flag" aria-hidden="true">&#127467;&#127479;</span>
+                    <span class="country-meta">
+                        <span class="country-name">France</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/france/1.jpg" alt="France" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="france" data-index="0" aria-label="View photo: Institut de France, Paris">
+                            <img src="../img/travel/france/2.webp" width="1200" height="900" alt="Institut de France, Paris — France" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Institut de France, Paris</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="france" data-index="1" aria-label="View photo: Sacré-Cœur, Paris">
+                            <img src="../img/travel/france/1.webp" width="900" height="1200" alt="Sacré-Cœur, Paris — France" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Sacré-Cœur, Paris</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="france" data-index="2" aria-label="View photo: French Riviera Sunset">
+                            <img src="../img/travel/france/3.webp" width="1200" height="900" alt="French Riviera Sunset — France" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>French Riviera Sunset</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Germany -->
             <article class="country-card" id="card-germany">
-                <span class="country-flag">&#127465;&#127466;</span>
-                <h3 class="country-name">Germany</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/germany/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="germany" aria-label="View photos from Germany">
+                    <span class="country-flag" aria-hidden="true">&#127465;&#127466;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Germany</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/germany/1.jpg" alt="Germany" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="0" aria-label="View photo: Deutsches Museum, Munich">
+                            <img src="../img/travel/germany/2.webp" width="1200" height="900" alt="Deutsches Museum, Munich — Germany" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Deutsches Museum, Munich</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="1" aria-label="View photo: Berlin Wall Memorial">
+                            <img src="../img/travel/germany/1.webp" width="900" height="1200" alt="Berlin Wall Memorial — Germany" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Berlin Wall Memorial</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="germany" data-index="2" aria-label="View photo: Pretzel &amp; Weissbier, Munich">
+                            <img src="../img/travel/germany/3.webp" width="900" height="1200" alt="Pretzel &amp; Weissbier, Munich — Germany" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Pretzel &amp; Weissbier, Munich</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Hungary -->
             <article class="country-card" id="card-hungary">
-                <span class="country-flag">&#127469;&#127482;</span>
-                <h3 class="country-name">Hungary</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/hungary/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="hungary" aria-label="View photos from Hungary">
+                    <span class="country-flag" aria-hidden="true">&#127469;&#127482;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Hungary</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">2 photos</span>
+                </button>
+                <div class="photo-grid count-2">
                     <figure class="photo-item">
-                        <img src="../img/travel/hungary/1.jpg" alt="Hungary" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="hungary" data-index="0" aria-label="View photo: Hungarian Parliament, Budapest">
+                            <img src="../img/travel/hungary/1.webp" width="1200" height="900" alt="Hungarian Parliament, Budapest — Hungary" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Hungarian Parliament, Budapest</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="hungary" data-index="1" aria-label="View photo: St. Stephen&#x27;s Basilica, Budapest">
+                            <img src="../img/travel/hungary/2.webp" width="1200" height="583" alt="St. Stephen&#x27;s Basilica, Budapest — Hungary" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>St. Stephen&#x27;s Basilica, Budapest</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Italy -->
             <article class="country-card" id="card-italy">
-                <span class="country-flag">&#127470;&#127481;</span>
-                <h3 class="country-name">Italy</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/italy/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="italy" aria-label="View photos from Italy">
+                    <span class="country-flag" aria-hidden="true">&#127470;&#127481;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Italy</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/italy/1.jpg" alt="Italy" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="0" aria-label="View photo: The Colosseum, Rome">
+                            <img src="../img/travel/italy/1.webp" width="1200" height="900" alt="The Colosseum, Rome — Italy" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>The Colosseum, Rome</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="1" aria-label="View photo: Spanish Steps, Rome">
+                            <img src="../img/travel/italy/2.webp" width="1200" height="900" alt="Spanish Steps, Rome — Italy" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Spanish Steps, Rome</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="italy" data-index="2" aria-label="View photo: Tiber River, Rome">
+                            <img src="../img/travel/italy/3.webp" width="1200" height="900" alt="Tiber River, Rome — Italy" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Tiber River, Rome</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Japan -->
             <article class="country-card" id="card-japan">
-                <span class="country-flag">&#127471;&#127477;</span>
-                <h3 class="country-name">Japan</h3>
-                <span class="country-region">Asia</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/japan/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="japan" aria-label="View photos from Japan">
+                    <span class="country-flag" aria-hidden="true">&#127471;&#127477;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Japan</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/japan/1.jpg" alt="Japan" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="0" aria-label="View photo: Kenroku-en Garden in Snow, Kanazawa">
+                            <img src="../img/travel/japan/1.webp" width="1200" height="900" alt="Kenroku-en Garden in Snow, Kanazawa — Japan" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Kenroku-en Garden in Snow, Kanazawa</figcaption>
                     </figure>
                     <figure class="photo-item">
-                        <img src="../img/travel/japan/2.jpg" alt="Japan" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="1" aria-label="View photo: Nara Park Deer">
+                            <img src="../img/travel/japan/2.webp" width="900" height="1200" alt="Nara Park Deer — Japan" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Nara Park Deer</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="japan" data-index="2" aria-label="View photo: Arashiyama Bamboo Grove, Kyoto">
+                            <img src="../img/travel/japan/3.webp" width="1200" height="900" alt="Arashiyama Bamboo Grove, Kyoto — Japan" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Arashiyama Bamboo Grove, Kyoto</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Monaco -->
             <article class="country-card" id="card-monaco">
-                <span class="country-flag">&#127474;&#127464;</span>
-                <h3 class="country-name">Monaco</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/monaco/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="monaco" aria-label="View photos from Monaco">
+                    <span class="country-flag" aria-hidden="true">&#127474;&#127464;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Monaco</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">2 photos</span>
+                </button>
+                <div class="photo-grid count-2">
                     <figure class="photo-item">
-                        <img src="../img/travel/monaco/1.jpg" alt="Monaco" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="monaco" data-index="0" aria-label="View photo: Larvotto Beach, Monaco">
+                            <img src="../img/travel/monaco/1.webp" width="1200" height="900" alt="Larvotto Beach, Monaco — Monaco" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Larvotto Beach, Monaco</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="monaco" data-index="1" aria-label="View photo: Monte Carlo">
+                            <img src="../img/travel/monaco/2.webp" width="900" height="1200" alt="Monte Carlo — Monaco" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Monte Carlo</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Netherlands -->
             <article class="country-card" id="card-netherlands">
-                <span class="country-flag">&#127475;&#127473;</span>
-                <h3 class="country-name">Netherlands</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/netherlands/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="netherlands" aria-label="View photos from Netherlands">
+                    <span class="country-flag" aria-hidden="true">&#127475;&#127473;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Netherlands</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/netherlands/1.jpg" alt="Netherlands" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="0" aria-label="View photo: Snowy Canal, Amsterdam">
+                            <img src="../img/travel/netherlands/1.webp" width="1200" height="900" alt="Snowy Canal, Amsterdam — Netherlands" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Snowy Canal, Amsterdam</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="1" aria-label="View photo: Amsterdam Streets">
+                            <img src="../img/travel/netherlands/2.webp" width="1200" height="900" alt="Amsterdam Streets — Netherlands" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Amsterdam Streets</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="netherlands" data-index="2" aria-label="View photo: Misty Canal Bridge, Amsterdam">
+                            <img src="../img/travel/netherlands/3.webp" width="1200" height="900" alt="Misty Canal Bridge, Amsterdam — Netherlands" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Misty Canal Bridge, Amsterdam</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Singapore -->
             <article class="country-card" id="card-singapore">
-                <span class="country-flag">&#127480;&#127468;</span>
-                <h3 class="country-name">Singapore</h3>
-                <span class="country-region">Asia</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/singapore/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="singapore" aria-label="View photos from Singapore">
+                    <span class="country-flag" aria-hidden="true">&#127480;&#127468;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Singapore</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/singapore/1.jpg" alt="Singapore" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="0" aria-label="View photo: Marina Bay Light Show">
+                            <img src="../img/travel/singapore/3.webp" width="1200" height="675" alt="Marina Bay Light Show — Singapore" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Marina Bay Light Show</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="1" aria-label="View photo: Supertree Grove, Gardens by the Bay">
+                            <img src="../img/travel/singapore/1.webp" width="675" height="1200" alt="Supertree Grove, Gardens by the Bay — Singapore" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Supertree Grove, Gardens by the Bay</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="singapore" data-index="2" aria-label="View photo: Sri Mariamman Temple">
+                            <img src="../img/travel/singapore/2.webp" width="1200" height="900" alt="Sri Mariamman Temple — Singapore" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Sri Mariamman Temple</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Spain -->
             <article class="country-card" id="card-spain">
-                <span class="country-flag">&#127466;&#127480;</span>
-                <h3 class="country-name">Spain</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/spain/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="spain" aria-label="View photos from Spain">
+                    <span class="country-flag" aria-hidden="true">&#127466;&#127480;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Spain</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">2 photos</span>
+                </button>
+                <div class="photo-grid count-2">
                     <figure class="photo-item">
-                        <img src="../img/travel/spain/1.jpg" alt="Spain" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="spain" data-index="0" aria-label="View photo: Toledo Valley">
+                            <img src="../img/travel/spain/1.webp" width="1200" height="900" alt="Toledo Valley — Spain" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Toledo Valley</figcaption>
                     </figure>
                     <figure class="photo-item">
-                        <img src="../img/travel/spain/2.jpg" alt="Spain" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="spain" data-index="1" aria-label="View photo: Barcelona at Sunset">
+                            <img src="../img/travel/spain/2.webp" width="1200" height="583" alt="Barcelona at Sunset — Spain" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Barcelona at Sunset</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Thailand -->
             <article class="country-card" id="card-thailand">
-                <span class="country-flag">&#127481;&#127469;</span>
-                <h3 class="country-name">Thailand</h3>
-                <span class="country-region">Asia</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/thailand/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="thailand" aria-label="View photos from Thailand">
+                    <span class="country-flag" aria-hidden="true">&#127481;&#127469;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Thailand</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/thailand/1.jpg" alt="Thailand" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="0" aria-label="View photo: Wat Pho, Bangkok">
+                            <img src="../img/travel/thailand/1.webp" width="900" height="1200" alt="Wat Pho, Bangkok — Thailand" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Wat Pho, Bangkok</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="1" aria-label="View photo: Floating Market, Thailand">
+                            <img src="../img/travel/thailand/2.webp" width="900" height="1200" alt="Floating Market, Thailand — Thailand" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Floating Market, Thailand</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="thailand" data-index="2" aria-label="View photo: Andaman Sea Sunset">
+                            <img src="../img/travel/thailand/3.webp" width="900" height="1200" alt="Andaman Sea Sunset — Thailand" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Andaman Sea Sunset</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- United Kingdom -->
             <article class="country-card" id="card-united-kingdom">
-                <span class="country-flag">&#127468;&#127463;</span>
-                <h3 class="country-name">United Kingdom</h3>
-                <span class="country-region">Europe</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/united-kingdom/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="united-kingdom" aria-label="View photos from United Kingdom">
+                    <span class="country-flag" aria-hidden="true">&#127468;&#127463;</span>
+                    <span class="country-meta">
+                        <span class="country-name">United Kingdom</span>
+                        <span class="country-region">Europe</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/united-kingdom/1.jpg" alt="United Kingdom" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="0" aria-label="View photo: Tower Bridge, London">
+                            <img src="../img/travel/united-kingdom/1.webp" width="1200" height="900" alt="Tower Bridge, London — United Kingdom" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Tower Bridge, London</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="1" aria-label="View photo: King&#x27;s College, Cambridge">
+                            <img src="../img/travel/united-kingdom/2.webp" width="1200" height="900" alt="King&#x27;s College, Cambridge — United Kingdom" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>King&#x27;s College, Cambridge</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-kingdom" data-index="2" aria-label="View photo: British Museum, London">
+                            <img src="../img/travel/united-kingdom/3.webp" width="900" height="1200" alt="British Museum, London — United Kingdom" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>British Museum, London</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- United States -->
             <article class="country-card" id="card-united-states-of-america">
-                <span class="country-flag">&#127482;&#127480;</span>
-                <h3 class="country-name">United States</h3>
-                <span class="country-region">North America</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/united-states/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="united-states-of-america" aria-label="View photos from United States">
+                    <span class="country-flag" aria-hidden="true">&#127482;&#127480;</span>
+                    <span class="country-meta">
+                        <span class="country-name">United States</span>
+                        <span class="country-region">North America</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/united-states/1.jpg" alt="United States" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="0" aria-label="View photo: Biscayne Bay &amp; Miami Skyline">
+                            <img src="../img/travel/united-states-of-america/2.webp" width="1200" height="900" alt="Biscayne Bay &amp; Miami Skyline — United States" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Biscayne Bay &amp; Miami Skyline</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="1" aria-label="View photo: Miami Beach">
+                            <img src="../img/travel/united-states-of-america/1.webp" width="900" height="1200" alt="Miami Beach — United States" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Miami Beach</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="united-states-of-america" data-index="2" aria-label="View photo: Magic Kingdom, Orlando">
+                            <img src="../img/travel/united-states-of-america/3.webp" width="900" height="1200" alt="Magic Kingdom, Orlando — United States" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Magic Kingdom, Orlando</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
             <!-- Vietnam -->
             <article class="country-card" id="card-vietnam">
-                <span class="country-flag">&#127483;&#127475;</span>
-                <h3 class="country-name">Vietnam</h3>
-                <span class="country-region">Asia</span>
-                <!--
-                PHOTOS — file convention: ../img/travel/vietnam/1.jpg, 2.jpg, …
-                <div class="photo-grid">
+                <button type="button" class="country-header country-header--btn" data-country="vietnam" aria-label="View photos from Vietnam">
+                    <span class="country-flag" aria-hidden="true">&#127483;&#127475;</span>
+                    <span class="country-meta">
+                        <span class="country-name">Vietnam</span>
+                        <span class="country-region">Asia</span>
+                    </span>
+                    <span class="photo-count">3 photos</span>
+                </button>
+                <div class="photo-grid count-3">
                     <figure class="photo-item">
-                        <img src="../img/travel/vietnam/1.jpg" alt="Vietnam" loading="lazy">
-                        <figcaption>Caption here</figcaption>
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="0" aria-label="View photo: Ninh Binh Pagoda">
+                            <img src="../img/travel/vietnam/1.webp" width="900" height="1200" alt="Ninh Binh Pagoda — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Ninh Binh Pagoda</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="1" aria-label="View photo: Trang An River Reflections">
+                            <img src="../img/travel/vietnam/2.webp" width="900" height="1200" alt="Trang An River Reflections — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Trang An River Reflections</figcaption>
+                    </figure>
+                    <figure class="photo-item">
+                        <button type="button" class="photo-trigger" data-country="vietnam" data-index="2" aria-label="View photo: Ha Long Bay">
+                            <img src="../img/travel/vietnam/3.webp" width="900" height="1200" alt="Ha Long Bay — Vietnam" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Ha Long Bay</figcaption>
                     </figure>
                 </div>
-                -->
             </article>
 
         </div>
@@ -397,9 +626,225 @@
 
 </main>
 
+<dialog id="travel-lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+        <div class="lightbox-bar">
+            <h2 class="lightbox-heading" id="lightbox-title">
+                <span id="lightbox-country"></span>
+                <span class="lightbox-counter" id="lightbox-counter"></span>
+            </h2>
+            <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+        </div>
+        <div class="lightbox-stage">
+            <img id="lightbox-img" src="" alt="" decoding="async">
+        </div>
+        <div class="lightbox-thumbs" id="lightbox-thumbs" hidden></div>
+        <div class="lightbox-footer">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+            <div class="lightbox-controls">
+                <button type="button" class="lightbox-nav-btn" id="lightbox-prev" aria-label="Previous photo">&#8592; Prev</button>
+                <button type="button" class="lightbox-nav-btn" id="lightbox-next" aria-label="Next photo">Next &#8594;</button>
+            </div>
+        </div>
+    </div>
+</dialog>
+
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="../js/theme.js"></script>
 <script>
+    // ── Native <dialog> lightbox ─────────────────────────────────────────────
+    const travelLightbox = (function initTravelLightbox() {
+        const dialog = document.getElementById('travel-lightbox');
+        if (!dialog) return { open: () => false, count: () => 0 };
+
+        const imgEl = document.getElementById('lightbox-img');
+        const countryEl = document.getElementById('lightbox-country');
+        const counterEl = document.getElementById('lightbox-counter');
+        const captionEl = document.getElementById('lightbox-caption');
+        const thumbsEl = document.getElementById('lightbox-thumbs');
+        const closeBtn = document.getElementById('lightbox-close');
+        const prevBtn = document.getElementById('lightbox-prev');
+        const nextBtn = document.getElementById('lightbox-next');
+
+        // Build per-country photo list directly from the rendered DOM
+        const galleries = new Map();
+        document.querySelectorAll('.country-card').forEach(card => {
+            const slug = card.id.replace(/^card-/, '');
+            const flag = card.querySelector('.country-flag')?.textContent?.trim() || '';
+            const name = card.querySelector('.country-name')?.textContent?.trim() || '';
+            const items = [];
+            card.querySelectorAll('.photo-item').forEach(fig => {
+                const img = fig.querySelector('img');
+                const cap = fig.querySelector('figcaption')?.textContent?.trim() || '';
+                if (img) {
+                    items.push({
+                        src: img.getAttribute('src'),
+                        alt: img.getAttribute('alt') || cap,
+                        caption: cap,
+                        label: flag ? `${flag} ${name}` : name
+                    });
+                }
+            });
+            if (items.length) galleries.set(slug, items);
+        });
+
+        let currentList = [];
+        let currentIndex = 0;
+
+        function renderThumbs() {
+            thumbsEl.innerHTML = '';
+            if (currentList.length <= 1) {
+                thumbsEl.hidden = true;
+                return;
+            }
+            thumbsEl.hidden = false;
+            currentList.forEach((item, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'lightbox-thumb';
+                btn.setAttribute('aria-label', `Show photo ${idx + 1}: ${item.caption}`);
+                if (idx === currentIndex) btn.setAttribute('aria-current', 'true');
+                const thumbImg = document.createElement('img');
+                thumbImg.src = item.src;
+                thumbImg.alt = '';
+                thumbImg.decoding = 'async';
+                btn.appendChild(thumbImg);
+                btn.addEventListener('click', () => {
+                    currentIndex = idx;
+                    renderSlide();
+                });
+                thumbsEl.appendChild(btn);
+            });
+        }
+
+        function renderSlide() {
+            const item = currentList[currentIndex];
+            if (!item) return;
+            imgEl.src = item.src;
+            imgEl.alt = item.alt;
+            countryEl.textContent = item.label;
+            counterEl.textContent = currentList.length > 1 ? `${currentIndex + 1} / ${currentList.length}` : '';
+            captionEl.textContent = item.caption;
+            prevBtn.disabled = currentList.length <= 1;
+            nextBtn.disabled = currentList.length <= 1;
+            thumbsEl.querySelectorAll('.lightbox-thumb').forEach((btn, idx) => {
+                if (idx === currentIndex) btn.setAttribute('aria-current', 'true');
+                else btn.removeAttribute('aria-current');
+            });
+        }
+
+        function step(delta) {
+            if (currentList.length <= 1) return;
+            currentIndex = (currentIndex + delta + currentList.length) % currentList.length;
+            renderSlide();
+        }
+
+        function openCountry(slug, index = 0) {
+            const list = galleries.get(slug);
+            if (!list || !list.length) return false;
+            currentList = list;
+            currentIndex = Math.max(0, Math.min(index, list.length - 1));
+            renderThumbs();
+            renderSlide();
+            if (!dialog.open) dialog.showModal();
+            return true;
+        }
+
+        // Runtime probe for discrete display transitions (Firefox 129+ parses allow-discrete without transitioning display)
+        let supportsDisplayTransition;
+        function canTransitionDisplay() {
+            if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+            if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) {
+                return false;
+            }
+            const probe = document.createElement('div');
+            probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+            document.body.appendChild(probe);
+            getComputedStyle(probe).display;
+            probe.style.display = 'none';
+            supportsDisplayTransition = getComputedStyle(probe).display === 'block';
+            probe.remove();
+            return supportsDisplayTransition;
+        }
+
+        function supportsTopLayerExit() {
+            return window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay();
+        }
+
+        async function closeTopLayer(element) {
+            if (!element.open || element.hasAttribute('data-closing')) return;
+            if (!supportsTopLayerExit()) {
+                element.setAttribute('data-closing', '');
+                const animations = element.getAnimations({ subtree: true });
+                if (animations.length > 0) {
+                    await Promise.race([
+                        Promise.allSettled(animations.map(a => a.finished)),
+                        new Promise(r => setTimeout(r, 2000)),
+                    ]);
+                }
+                if (!element.hasAttribute('data-closing')) return;
+                element.removeAttribute('data-closing');
+            }
+            element.close();
+        }
+
+        document.addEventListener('click', event => {
+            const photoTrigger = event.target.closest('.photo-trigger');
+            if (photoTrigger) {
+                openCountry(photoTrigger.dataset.country, Number(photoTrigger.dataset.index) || 0);
+                return;
+            }
+            const headerTrigger = event.target.closest('.country-header--btn');
+            if (headerTrigger) {
+                openCountry(headerTrigger.dataset.country, 0);
+            }
+        });
+
+        closeBtn.addEventListener('click', () => closeTopLayer(dialog));
+        prevBtn.addEventListener('click', () => step(-1));
+        nextBtn.addEventListener('click', () => step(1));
+
+        dialog.addEventListener('keydown', event => {
+            if (event.key === 'ArrowLeft') {
+                event.preventDefault();
+                step(-1);
+            } else if (event.key === 'ArrowRight') {
+                event.preventDefault();
+                step(1);
+            }
+        });
+
+        // Route native close requests (Esc, closedby light dismiss) through exit animation fallback when needed
+        dialog.addEventListener('cancel', event => {
+            if (!supportsTopLayerExit()) {
+                event.preventDefault();
+                closeTopLayer(dialog);
+            }
+        });
+
+        // Fallback for browsers without <dialog closedby="any"> support (e.g. Safari)
+        if (!('closedBy' in HTMLDialogElement.prototype)) {
+            dialog.addEventListener('click', event => {
+                if (event.target !== dialog) return;
+                const rect = dialog.getBoundingClientRect();
+                const isDialogContent = (
+                    rect.top <= event.clientY &&
+                    event.clientY <= rect.top + rect.height &&
+                    rect.left <= event.clientX &&
+                    event.clientX <= rect.left + rect.width
+                );
+                if (isDialogContent) return;
+                closeTopLayer(dialog);
+            });
+        }
+
+        return {
+            open: openCountry,
+            count: slug => galleries.get(slug)?.length || 0,
+        };
+    })();
+
+    // ── Interactive Leaflet travel map ───────────────────────────────────────
     const map = L.map('map').setView([20, 0], 2);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors'
@@ -446,6 +891,12 @@
         setTimeout(() => card.classList.remove('highlight'), 2000);
     }
 
+    function tooltipLabel(name, slug) {
+        const n = travelLightbox.count(slug);
+        if (!n) return name;
+        return `${name} · ${n} ${n === 1 ? 'photo' : 'photos'}`;
+    }
+
     fetch("https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json")
         .then(res => res.json())
         .then(world => {
@@ -459,12 +910,37 @@
                 onEachFeature: (feature, layer) => {
                     const nm = normalizeName(feature.properties.name);
                     if (visited[nm]) {
-                        layer.on('click', () => scrollToCard(nm));
+                        const slug = nm.replace(/ /g, '-');
+                        layer.on('click', () => {
+                            if (!travelLightbox.open(slug, 0)) {
+                                scrollToCard(nm);
+                            }
+                        });
+                        layer.on('mouseover', () => layer.setStyle({ fillOpacity: 0.85, weight: 2 }));
+                        layer.on('mouseout', () => layer.setStyle({ fillOpacity: 0.65, weight: 1.5 }));
+                        layer.bindTooltip(tooltipLabel(visited[nm].title, slug), { sticky: true });
+                    } else {
+                        layer.bindTooltip(feature.properties.name, { sticky: true });
                     }
-                    layer.bindTooltip(feature.properties.name, { sticky: true });
                 }
             }).addTo(map);
         });
+
+    // Clickable markers for microstates too small to appear clearly in world.geo.json
+    [
+        { slug: "monaco",    title: "Monaco",    coords: [43.7384, 7.4246] },
+        { slug: "singapore", title: "Singapore", coords: [1.3521, 103.8198] },
+    ].forEach(({ slug, title, coords }) => {
+        const pin = L.circleMarker(coords, {
+            radius: 6,
+            color: "#ffffff",
+            weight: 1.5,
+            fillColor: "#005f73",
+            fillOpacity: 0.9,
+        }).addTo(map);
+        pin.bindTooltip(tooltipLabel(title, slug), { sticky: true });
+        pin.on('click', () => travelLightbox.open(slug, 0));
+    });
 </script>
 </body>
 </html>
