@@ -797,6 +797,12 @@ html[data-theme="dark"] .contact-error {
   transform: translateY(-1px);
 }
 
+.contact-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
 .contact-submit-hint {
   font-size: 0.8rem;
   color: var(--hub-muted);
@@ -812,9 +818,19 @@ html[data-theme="dark"] .contact-error {
   background: rgba(148, 211, 162, 0.2);
 }
 
+.contact-status.is-error {
+  color: #b42318;
+  background: rgba(217, 48, 37, 0.12);
+}
+
 html[data-theme="dark"] .contact-status {
   color: #3fb950;
   background: rgba(63, 185, 80, 0.15);
+}
+
+html[data-theme="dark"] .contact-status.is-error {
+  color: #ff7b72;
+  background: rgba(255, 123, 114, 0.15);
 }
 
 /* ─── /now/ Page Styles ───────────────────────────────────────────────────── */

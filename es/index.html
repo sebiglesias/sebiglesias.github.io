@@ -665,26 +665,42 @@
 			</div>
 
 			<div class="contact-form-card">
-				<div class="contact-form-title">O armá un mensaje rápido</div>
-				<form id="contact-form" action="mailto:me@sebiglesias.com.ar" method="GET" novalidate data-sent-msg="Abriendo tu cliente de correo con el borrador listo.">
+				<div class="contact-form-title">O enviá un mensaje directo</div>
+				<form id="contact-form" action="mailto:me@sebiglesias.com.ar" method="GET" novalidate
+					data-endpoint="https://sebiglesias-contact.sebo-iglesias96.workers.dev/contact"
+					data-turnstile-sitekey=""
+					data-sending-msg="Enviando..."
+					data-sent-msg="✓ ¡Mensaje enviado! Gracias por escribir."
+					data-fallback-msg="Abriendo tu cliente de correo con el borrador listo."
+					data-error-msg="No se pudo enviar ahora. Usá Escribime o Copiar email arriba.">
+					<div class="visually-hidden" aria-hidden="true">
+						<label for="contact-company-website">Sitio web de empresa</label>
+						<input type="text" id="contact-company-website" name="company_website" tabindex="-1" autocomplete="off">
+					</div>
 					<div class="contact-field">
 						<label for="contact-name">Tu nombre <span aria-hidden="true">*</span></label>
-						<input type="text" id="contact-name" name="name" autocomplete="name" enterkeyhint="next" required data-error="contact-name-error">
-						<div id="contact-name-error" class="contact-error">Por favor ingresá tu nombre.</div>
+						<input type="text" id="contact-name" name="name" autocomplete="name" enterkeyhint="next" required minlength="2" maxlength="80" data-error="contact-name-error">
+						<div id="contact-name-error" class="contact-error">Por favor ingresá tu nombre (al menos 2 caracteres).</div>
+					</div>
+					<div class="contact-field">
+						<label for="contact-email">Tu email <span aria-hidden="true">*</span></label>
+						<input type="email" id="contact-email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required maxlength="120" data-error="contact-email-error">
+						<div id="contact-email-error" class="contact-error">Por favor ingresá un email válido (ej. vos@ejemplo.com).</div>
 					</div>
 					<div class="contact-field">
 						<label for="contact-subject">Asunto <span aria-hidden="true">*</span></label>
-						<input type="text" id="contact-subject" name="subject" enterkeyhint="next" required data-error="contact-subject-error">
-						<div id="contact-subject-error" class="contact-error">Por favor ingresá un asunto breve.</div>
+						<input type="text" id="contact-subject" name="subject" enterkeyhint="next" required minlength="3" maxlength="120" data-error="contact-subject-error">
+						<div id="contact-subject-error" class="contact-error">Por favor ingresá un asunto breve (al menos 3 caracteres).</div>
 					</div>
 					<div class="contact-field">
 						<label for="contact-message">Mensaje <span aria-hidden="true">*</span></label>
-						<textarea id="contact-message" name="message" required minlength="10" data-error="contact-message-error"></textarea>
+						<textarea id="contact-message" name="message" required minlength="10" maxlength="3000" data-error="contact-message-error"></textarea>
 						<div id="contact-message-error" class="contact-error">Por favor escribí un mensaje (al menos 10 caracteres).</div>
 					</div>
+					<div id="contact-turnstile"></div>
 					<div class="contact-submit-row">
-						<button type="submit" class="contact-submit-btn">Abrir borrador de mail →</button>
-						<span class="contact-submit-hint">Se abre pre-llenado en tu app de correo</span>
+						<button type="submit" class="contact-submit-btn">Enviar mensaje →</button>
+						<span class="contact-submit-hint">Te respondo directo a tu email</span>
 					</div>
 					<div id="contact-form-status" class="contact-status" role="status" hidden></div>
 				</form>
